@@ -549,6 +549,23 @@ footer p {
 }
 
 </style>
+
+<script>
+window.goatcounter = {
+    path: (function () {
+        let path = window.location.pathname;
+        path = path.replace(/\/index\.html$/i, "");
+        path = path.replace(/\/+$/, "");
+        return path || "/";
+    })()
+};
+</script>
+<script
+    data-goatcounter="https://phamtrankhoinguyen.goatcounter.com/count"
+    async
+    src="https://gc.zgo.at/count.js">
+</script>
+
 </head>
 
 <body>
