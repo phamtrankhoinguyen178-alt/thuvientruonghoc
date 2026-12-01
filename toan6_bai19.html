@@ -56,6 +56,44 @@ margin-top:30px;
 margin-bottom:15px;
 }
 
+.img{
+display:block;
+max-width:500px;
+width:100%;
+margin:25px auto;
+border-radius:12px;
+cursor:pointer;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+#imgBox{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+display:none;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+#imgBox img{
+max-width:90%;
+max-height:90%;
+border-radius:10px;
+}
+
+#imgBox span{
+position:absolute;
+top:20px;
+right:30px;
+font-size:40px;
+color:white;
+cursor:pointer;
+}
+
 .box p{
 font-size:24px;
 margin:12px 0;
@@ -137,6 +175,8 @@ Hai đường chéo bằng nhau.
 
 </ul>
 
+<img src="hinhchunhat.png" class="img" onclick="openImg(this)">
+
 <h3>🔍 Ví dụ 1</h3>
 
 <p>
@@ -192,6 +232,8 @@ Các cặp góc đối bằng nhau.
 </li>
 
 </ul>
+
+<img src="hinhthoi.jpg" class="img" onclick="openImg(this)">
 
 <h3>🔍 Ví dụ 2</h3>
 
@@ -264,6 +306,8 @@ Hai đường chéo cắt nhau tại trung điểm của mỗi đường.
 </li>
 
 </ul>
+
+<img src="hinhbinhhanh.jpg" class="img" onclick="openImg(this)">
 
 <h3>🔍 Ví dụ 3</h3>
 
@@ -349,6 +393,8 @@ Hai góc kề một đáy bằng nhau.
 
 </ul>
 
+<img src="hinhthangcan.png" class="img" onclick="openImg(this)">
+
 <h3>🔍 Ví dụ 4</h3>
 
 <p>
@@ -406,6 +452,22 @@ Hình thang cân có hai cạnh bên bằng nhau, hai đường chéo bằng nha
 </ul>
 
 </div>
+
+<div id="imgBox" onclick="closeImg()">
+<span>✖</span>
+<img id="bigImg">
+</div>
+
+<script>
+function openImg(img){
+document.getElementById("imgBox").style.display="flex";
+document.getElementById("bigImg").src=img.src;
+}
+
+function closeImg(){
+document.getElementById("imgBox").style.display="none";
+}
+</script>
 
 </body>
 </html>

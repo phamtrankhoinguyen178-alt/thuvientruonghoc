@@ -5,7 +5,6 @@
 <title>Bài 18: Hình tam giác đều - Hình vuông - Hình lục giác đều</title>
 
 <style>
-
 body{
 margin:0;
 font-family:Arial,sans-serif;
@@ -23,6 +22,7 @@ border-radius:8px;
 text-decoration:none;
 font-weight:bold;
 font-size:18px;
+z-index:1000;
 }
 
 .back:hover{
@@ -61,15 +61,6 @@ font-size:24px;
 margin:12px 0;
 }
 
-.box ul{
-padding-left:35px;
-}
-
-.box li{
-font-size:24px;
-margin:10px 0;
-}
-
 footer{
 background:#0b2a88;
 color:white;
@@ -77,6 +68,44 @@ text-align:center;
 padding:20px;
 margin-top:30px;
 font-size:20px;
+}
+
+.img{
+display:block;
+max-width:500px;
+width:100%;
+margin:25px auto;
+border-radius:12px;
+cursor:pointer;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+#imgBox{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+display:none;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+#imgBox img{
+max-width:90%;
+max-height:90%;
+border-radius:10px;
+}
+
+#imgBox span{
+position:absolute;
+top:20px;
+right:30px;
+font-size:40px;
+color:white;
+cursor:pointer;
 }
 
 @media(max-width:900px){
@@ -94,13 +123,11 @@ font-size:30px;
 font-size:26px;
 }
 
-.box p,
-.box li{
+.box p{
 font-size:20px;
 }
 
 }
-
 </style>
 
 </head>
@@ -132,6 +159,8 @@ Ba góc bằng nhau và bằng 60°.
 </li>
 
 </ul>
+
+<img src="tamgiacdeu.png" class="img" onclick="openImg(this)">
 
 <h3>🔍 Ví dụ 1</h3>
 
@@ -176,6 +205,8 @@ Hai đường chéo bằng nhau.
 </li>
 
 </ul>
+
+<img src="hinhvuong11.png" class="img" onclick="openImg(this)">
 
 <h3>🔍 Ví dụ 2</h3>
 
@@ -249,6 +280,8 @@ Ba đường chéo chính bằng nhau.
 
 </ul>
 
+<img src="hinhlucgiacdeu.jpg" class="img" onclick="openImg(this)">
+
 <h3>🔍 Ví dụ 3</h3>
 
 <p>
@@ -306,6 +339,22 @@ Mỗi góc của hình lục giác đều bằng 120°.
 </ul>
 
 </div>
+
+<div id="imgBox" onclick="closeImg()">
+<span>✖</span>
+<img id="bigImg">
+</div>
+
+<script>
+function openImg(img){
+document.getElementById("imgBox").style.display="flex";
+document.getElementById("bigImg").src=img.src;
+}
+
+function closeImg(){
+document.getElementById("imgBox").style.display="none";
+}
+</script>
 
 
 
