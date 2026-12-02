@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trắc nghiệm Công nghệ 7 - Nông Trại</title>
+<title>Trắc nghiệm GDCD 7</title>
 
 <style>
 *{box-sizing:border-box}
@@ -717,10 +718,10 @@ font-size:14px;
 
 <a href="khoi7tracnghiem.html" class="back">⬅ Quay lại</a>
 
-<h1>🌱 TRẮC NGHIỆM CÔNG NGHỆ 7</h1>
+<h1>📚 TRẮC NGHIỆM GDCD 7</h1>
 
 <div class="info">
-🚜 TRÒ CHƠI NÔNG TRẠI - CHINH PHỤC KIẾN THỨC CÔNG NGHỆ
+⚖️ TRÒ CHƠI KIẾN THỨC - CHINH PHỤC GDCD 7
 </div>
 
 <div class="game">
@@ -783,7 +784,7 @@ class="start"
 id="startButton"
 onclick="startGame()"
 >
-🌱 BẮT ĐẦU LÀM NÔNG
+📚 BẮT ĐẦU
 </button>
 
 </div>
@@ -797,7 +798,7 @@ onclick="startGame()"
 </div>
 
 <div class="status" id="status">
-Hãy bấm BẮT ĐẦU để khám phá kiến thức Công nghệ 7!
+Hãy bấm BẮT ĐẦU để chinh phục kiến thức GDCD 7!
 </div>
 
 </div>
@@ -806,14 +807,14 @@ Hãy bấm BẮT ĐẦU để khám phá kiến thức Công nghệ 7!
 
 <div class="question-box" id="questionBox">
 
-<h2>🌾 CÂY TRỒNG GẶP VẤN ĐỀ!</h2>
+<h2>📚 THỬ THÁCH KIẾN THỨC GDCD!</h2>
 
 <div class="question" id="question"></div>
 
 <div id="answers"></div>
 
 <button class="check" onclick="checkAnswer()">
-🚜 TRẢ LỜI
+✅ TRẢ LỜI
 </button>
 
 </div>
@@ -834,69 +835,65 @@ Hãy bấm BẮT ĐẦU để khám phá kiến thức Công nghệ 7!
 
 const questionBank=[
 
-["Trồng trọt có vai trò quan trọng là:",["Cung cấp lương thực, thực phẩm cho con người","Chỉ tạo cảnh quan","Chỉ cung cấp nguyên liệu xây dựng","Không có vai trò gì"],0],
+["Công dân là người dân của một nước, có các quyền và nghĩa vụ theo quy định của:",["Gia đình","Bạn bè","Nhà trường","Pháp luật"],3],
 
-["Cây trồng cung cấp nguyên liệu cho:",["Công nghiệp chế biến","Chỉ trường học","Chỉ giao thông","Chỉ xây dựng"],0],
+["Một trong những quyền cơ bản của công dân là quyền:",["Được nói dối","Được gây mất trật tự","Được vi phạm pháp luật","Được học tập"],3],
 
-["Đất trồng là:",["Lớp đất trên bề mặt tơi xốp, có khả năng cung cấp nước và chất dinh dưỡng cho cây","Đá cứng","Cát khô hoàn toàn","Nước"],0],
+["Trẻ em có quyền được:",["Phá hoại tài sản","Học tập","Đánh nhau","Bỏ học"],1],
 
-["Một trong những thành phần của đất trồng là:",["Phần rắn","Ánh sáng","Gió","Âm thanh"],0],
+["Quyền được học tập có nghĩa là mọi công dân đều có quyền:",["Chỉ học khi thích","Không cần đến trường","Bỏ học tùy ý","Học tập suốt đời"],3],
 
-["Đất trồng có vai trò đối với cây là:",["Cung cấp nước, chất dinh dưỡng và giúp cây đứng vững","Chỉ tạo bóng mát","Chỉ cung cấp ánh sáng","Chỉ tạo nhiệt"],0],
+["Tự lập là:",["Luôn nhờ người khác làm hộ","Không làm bất cứ việc gì","Phụ thuộc hoàn toàn vào người khác","Tự làm lấy công việc của mình"],3],
 
-["Phân bón là:",["Sản phẩm được sử dụng để cung cấp chất dinh dưỡng cho cây trồng","Một loại thuốc trừ sâu","Một loại hạt giống","Một loại đất"],0],
+["Người có tính tự lập thường:",["Không chịu trách nhiệm","Ngại suy nghĩ","Chủ động trong công việc","Luôn chờ người khác giúp"],2],
 
-["Phân hữu cơ có nguồn gốc chủ yếu từ:",["Chất thải động vật và thực vật","Đá tự nhiên","Kim loại","Nhựa"],0],
+["Tự lập giúp con người:",["Trưởng thành và có trách nhiệm hơn","Không cần học tập","Lười biếng hơn","Phụ thuộc hơn"],0],
 
-["Phân hóa học thường có đặc điểm:",["Chứa các chất dinh dưỡng ở dạng tương đối dễ sử dụng cho cây","Không có chất dinh dưỡng","Chỉ dùng để tưới nước","Không được sử dụng trong trồng trọt"],0],
+["Biểu hiện của người tự lập là:",["Nhờ bố mẹ làm bài tập","Tự chuẩn bị bài trước khi đến lớp","Luôn chờ bạn làm bài","Không làm việc nhà"],1],
 
-["Bón phân đúng cách giúp:",["Cây sinh trưởng và phát triển tốt","Cây ngừng phát triển","Làm đất luôn khô","Làm cây chết trong mọi trường hợp"],0],
+["Tự nhận thức bản thân là:",["Hiểu rõ điểm mạnh và điểm yếu của mình","Chỉ quan tâm đến người khác","Không biết mình là ai","Luôn cho mình đúng"],0],
 
-["Giống cây trồng là:",["Quần thể cây có đặc điểm di truyền giống nhau và có giá trị sử dụng","Một loại phân bón","Một loại đất","Một loại sâu bệnh"],0],
+["Tự nhận thức đúng về bản thân giúp chúng ta:",["Không cần cố gắng","Trở nên tự ti","Phát huy điểm mạnh và khắc phục điểm yếu","Tránh mọi hoạt động"],2],
 
-["Hạt giống tốt cần có đặc điểm:",["Sạch bệnh, có sức nảy mầm tốt","Bị sâu bệnh","Không có khả năng nảy mầm","Bị mốc"],0],
+["Biểu hiện của tự nhận thức đúng là:",["Biết mình còn hạn chế và cố gắng sửa chữa","Không nghe góp ý","Đổ lỗi cho người khác","Luôn cho rằng mình hoàn hảo"],0],
 
-["Gieo hạt đúng thời vụ giúp:",["Cây sinh trưởng thuận lợi","Cây không nảy mầm","Làm cây chết ngay","Không ảnh hưởng gì"],0],
+["Người biết yêu thương con người thường:",["Chỉ quan tâm đến bản thân","Quan tâm và giúp đỡ người khác","Chê bai người khác","Thờ ơ trước khó khăn"],1],
 
-["Khi gieo trồng cần chú ý:",["Mật độ và khoảng cách phù hợp","Gieo càng dày càng tốt","Không cần tưới nước","Không cần chăm sóc"],0],
+["Yêu thương con người là:",["Quan tâm, chia sẻ và giúp đỡ người khác","Chỉ quan tâm đến bạn thân","Lợi dụng người khác","Chỉ giúp người giàu"],0],
 
-["Tưới nước cho cây nhằm:",["Cung cấp nước cần thiết cho cây","Làm cây không phát triển","Làm đất cứng hoàn toàn","Loại bỏ ánh sáng"],0],
+["Hành động nào thể hiện lòng yêu thương con người?",["Giúp đỡ bạn khi gặp khó khăn","Đánh bạn","Bỏ mặc người gặp nạn","Chê bai bạn"],0],
 
-["Làm cỏ có tác dụng:",["Loại bỏ cây dại cạnh tranh chất dinh dưỡng với cây trồng","Làm cây trồng chết","Tăng sâu bệnh","Làm đất mất nước hoàn toàn"],0],
+["Siêng năng là:",["Không chịu học tập","Chỉ làm việc khi bị ép","Làm việc thường xuyên, đều đặn","Lười biếng"],2],
 
-["Vun xới đất giúp:",["Làm đất tơi xốp và tạo điều kiện cho rễ phát triển","Làm đất cứng hơn","Làm cây không cần nước","Làm cây ngừng sinh trưởng"],0],
+["Kiên trì là:",["Cố gắng đến cùng dù gặp khó khăn","Trốn tránh nhiệm vụ","Bỏ cuộc ngay khi thất bại","Không làm việc"],0],
 
-["Sâu bệnh gây hại cho cây trồng có thể làm:",["Giảm năng suất và chất lượng nông sản","Tăng năng suất trong mọi trường hợp","Cây luôn phát triển nhanh","Không ảnh hưởng đến cây"],0],
+["Siêng năng, kiên trì giúp con người:",["Đạt được mục tiêu","Không cần cố gắng","Dễ bỏ cuộc","Trở nên lười biếng"],0],
 
-["Biện pháp phòng trừ sâu bệnh nên ưu tiên:",["Biện pháp phòng là chính","Không cần phòng trừ","Dùng thuốc tùy ý","Chỉ bắt sâu khi cây chết"],0],
+["Biểu hiện của siêng năng là:",["Chăm chỉ học bài hằng ngày","Thường xuyên nghỉ học","Chỉ học trước khi kiểm tra","Không làm bài tập"],0],
 
-["Thu hoạch đúng thời điểm giúp:",["Đảm bảo năng suất và chất lượng nông sản","Làm giảm chất lượng trong mọi trường hợp","Làm cây không có sản phẩm","Không có tác dụng"],0],
+["Tôn trọng sự thật là:",["Công nhận và bảo vệ sự thật","Nói sai sự thật","Đổ lỗi cho người khác","Che giấu mọi sự thật"],0],
 
-["Bảo quản nông sản nhằm:",["Hạn chế hao hụt và giữ chất lượng sản phẩm","Làm sản phẩm nhanh hỏng","Tăng sâu bệnh","Làm sản phẩm mất hoàn toàn giá trị"],0],
+["Người tôn trọng sự thật sẽ:",["Che giấu khuyết điểm của mình","Bịa chuyện","Luôn nói dối","Nói đúng sự thật"],3],
 
-["Chăn nuôi là hoạt động:",["Nuôi dưỡng và chăm sóc vật nuôi để tạo ra sản phẩm","Trồng cây","Khai thác khoáng sản","Sản xuất điện"],0],
+["Hành động nào thể hiện tôn trọng sự thật?",["Nói dối giáo viên","Nhận lỗi khi mình làm sai","Đổ lỗi cho bạn","Che giấu sự việc"],1],
 
-["Vật nuôi cung cấp:",["Thịt, trứng, sữa và các sản phẩm khác","Chỉ nước","Chỉ đất","Chỉ ánh sáng"],0],
+["Tôn trọng sự thật giúp con người:",["Mất niềm tin","Được mọi người tin tưởng","Trở nên gian dối","Không có bạn bè"],1],
 
-["Giống vật nuôi có vai trò:",["Quyết định một phần năng suất và chất lượng sản phẩm chăn nuôi","Không ảnh hưởng đến vật nuôi","Chỉ tạo màu sắc","Chỉ làm vật nuôi lớn chậm"],0],
+["Giữ gìn truyền thống gia đình là:",["Chê bai truyền thống","Từ bỏ mọi truyền thống","Không quan tâm đến gia đình","Trân trọng và phát huy những giá trị tốt đẹp của gia đình"],3],
 
-["Thức ăn chăn nuôi cung cấp cho vật nuôi:",["Chất dinh dưỡng và năng lượng","Ánh sáng","Kim loại","Không khí"],0],
+["Truyền thống gia đình có thể là:",["Không tôn trọng người khác","Hiếu học","Gây gổ","Lười biếng"],1],
 
-["Chuồng nuôi cần đảm bảo:",["Sạch sẽ, thoáng mát và phù hợp với vật nuôi","Luôn ẩm ướt","Thiếu ánh sáng hoàn toàn","Không cần vệ sinh"],0],
+["Một biểu hiện giữ gìn truyền thống gia đình là:",["Không nghe lời cha mẹ","Kính trọng ông bà, cha mẹ","Chê bai nghề truyền thống","Không quan tâm người thân"],1],
 
-["Vệ sinh chuồng nuôi có tác dụng:",["Hạn chế mầm bệnh và bảo vệ sức khỏe vật nuôi","Làm vật nuôi dễ mắc bệnh","Tăng ô nhiễm","Không có tác dụng"],0],
+["Tình yêu thương con người được thể hiện qua:",["Sự quan tâm và chia sẻ","Sự ganh ghét","Sự thờ ơ","Sự ích kỉ"],0],
 
-["Phòng bệnh cho vật nuôi cần:",["Tiêm phòng và chăm sóc, vệ sinh đúng cách","Không cần vệ sinh","Cho ăn thức ăn hỏng","Để vật nuôi ở nơi bẩn"],0],
+["Quyền và nghĩa vụ của công dân được quy định trong:",["Truyện cổ tích","Sở thích cá nhân","Pháp luật","Nội quy gia đình"],2],
 
-["Nuôi dưỡng vật nuôi đúng kỹ thuật giúp:",["Vật nuôi khỏe mạnh và phát triển tốt","Vật nuôi chậm lớn","Vật nuôi dễ mắc bệnh","Giảm sức khỏe"],0],
+["Hành vi nào là sống có trách nhiệm?",["Hoàn thành nhiệm vụ được giao","Trốn tránh nhiệm vụ","Đổ lỗi cho người khác","Không giữ lời hứa"],0],
 
-["Thủy sản là các loài động vật, thực vật:",["Sống trong môi trường nước","Chỉ sống trên cạn","Chỉ sống trên cây","Chỉ sống trong đất khô"],0],
+["Khi mắc lỗi, chúng ta nên:",["Bỏ đi","Nhận lỗi và sửa chữa","Che giấu lỗi","Đổ lỗi cho người khác"],1],
 
-["Nuôi thủy sản có thể cung cấp:",["Thực phẩm và nguyên liệu có giá trị","Chỉ nước uống","Chỉ gỗ","Chỉ khoáng sản"],0],
-
-["Môi trường nuôi thủy sản cần:",["Đảm bảo chất lượng nước phù hợp","Luôn ô nhiễm","Không cần kiểm tra nước","Không cần chăm sóc"],0],
-
-["Bảo vệ môi trường trong trồng trọt và chăn nuôi cần:",["Sử dụng tài nguyên hợp lí và xử lí chất thải đúng cách","Xả chất thải trực tiếp ra môi trường","Sử dụng thuốc tùy ý","Đốt mọi chất thải"],0]
+["Khi bạn gặp khó khăn trong học tập, em nên:",["Bỏ mặc bạn","Giúp đỡ và động viên bạn","Chê bai bạn","Làm bạn buồn"],1]
 
 ];
 
@@ -916,10 +913,10 @@ document.getElementById("overlay").classList.remove("show");
 document.getElementById("result").style.display="none";
 document.getElementById("result").classList.remove("lose");
 
-document.getElementById("startButton").innerHTML="🔄 LÀM NÔNG LẠI";
+document.getElementById("startButton").innerHTML="🔄 CHƠI LẠI";
 
 document.getElementById("status").innerHTML=
-"🚜 Người nông dân đang chuẩn bị nông trại...";
+"🚜 Đang chuẩn bị thử thách kiến thức GDCD...";
 
 let shuffled=[...questionBank];
 
@@ -1027,7 +1024,7 @@ return;
 }
 
 document.getElementById("status").innerHTML=
-"🌾 Chính xác! Nông trại đang phát triển rất tốt!";
+"🎉 Chính xác! Bạn đang tiến bộ rất tốt!";
 
 setTimeout(showQuestion,900);
 
@@ -1054,13 +1051,13 @@ document.getElementById("result").style.display="block";
 document.getElementById("result").classList.add("lose");
 
 document.getElementById("resultTitle").innerHTML=
-"💥 NÔNG TRẠI GẶP KHÓ KHĂN!";
+"📖 CHƯA CHINH PHỤC ĐƯỢC!";
 
 document.getElementById("resultText").innerHTML=
 "❌ Bạn đã trả lời sai câu hỏi!<br><br>"+
 "🌾 Bạn đã hoàn thành "+currentQuestion+
 "/10 nhiệm vụ.<br><br>"+
-"📚 Hãy ôn lại kiến thức Công nghệ 7 và thử lại!";
+"📚 Hãy ôn lại kiến thức GDCD 7 và thử lại!";
 
 }
 
@@ -1077,7 +1074,7 @@ document.getElementById("progressText").innerHTML=
 "🏆 HOÀN THÀNH 10/10 NHIỆM VỤ!";
 
 document.getElementById("status").innerHTML=
-"🌱 Nông trại đã phát triển thành công!";
+"🏆 Bạn đã hoàn thành thử thách GDCD 7!";
 
 document.getElementById("result").style.display="block";
 
@@ -1087,7 +1084,7 @@ document.getElementById("resultTitle").innerHTML=
 document.getElementById("resultText").innerHTML=
 "🎉 XUẤT SẮC!<br><br>"+
 "🌾 Bạn đã hoàn thành cả 10 nhiệm vụ!<br><br>"+
-"🚜 Bạn đã chinh phục kiến thức Công nghệ 7!<br><br>"+
+"📚 Bạn đã chinh phục kiến thức GDCD 7!<br><br>"+
 "🌱 Nông trại của bạn đã phát triển xanh tốt!";
 
 }
