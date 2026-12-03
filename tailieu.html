@@ -1,12 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tài Liệu </title>
+<title>Tài Liệu Học Tập</title>
 
 <style>
-
 *{
 margin:0;
 padding:0;
@@ -95,11 +95,17 @@ cursor:pointer;
 background:#e55d00;
 }
 
+.subject{
+margin-bottom:40px;
+}
+
 .title{
-font-size:28px;
+font-size:27px;
 font-weight:bold;
 color:#0b2a88;
 margin-bottom:20px;
+padding-bottom:12px;
+border-bottom:3px solid #ff6a00;
 }
 
 .docs{
@@ -110,7 +116,7 @@ gap:20px;
 
 .doc{
 background:white;
-padding:20px;
+padding:22px;
 border-radius:12px;
 box-shadow:0 5px 15px rgba(0,0,0,.1);
 transition:.3s;
@@ -123,11 +129,24 @@ transform:translateY(-5px);
 .doc h3{
 color:#0b2a88;
 margin-bottom:10px;
+font-size:21px;
 }
 
 .doc p{
 color:#666;
 margin-bottom:15px;
+line-height:1.5;
+}
+
+.tag{
+display:inline-block;
+background:#e8efff;
+color:#0b2a88;
+padding:5px 10px;
+border-radius:5px;
+font-size:13px;
+font-weight:bold;
+margin-bottom:12px;
 }
 
 .doc a{
@@ -144,6 +163,16 @@ font-weight:bold;
 background:#e55d00;
 }
 
+.no-result{
+display:none;
+text-align:center;
+background:white;
+padding:25px;
+border-radius:10px;
+color:#777;
+margin-top:20px;
+}
+
 footer{
 background:#0b2a88;
 color:white;
@@ -153,7 +182,6 @@ margin-top:50px;
 }
 
 @media(max-width:700px){
-
 .docs{
 grid-template-columns:1fr;
 }
@@ -162,96 +190,130 @@ grid-template-columns:1fr;
 flex-direction:column;
 }
 
+header h1{
+font-size:30px;
 }
-
+}
 </style>
 </head>
 
 <body>
 
 <header>
-
-<h1>📄 TÀI LIỆU</h1>
-
-<p>Kho tài liệu học tập THCS </p>
+<h1>📚 KHO TÀI LIỆU HỌC TẬP</h1>
+<p>Tổng hợp tài liệu các môn học dành cho học sinh THCS</p>
 
 <a href="index.html" class="home-btn">
 🏠 Trang Chủ
 </a>
-
 </header>
 
 <div class="container">
 
 <div class="search-box">
-
 <h2>🔍 Tìm Kiếm Tài Liệu</h2>
 
 <div class="search">
-
-<input type="text" id="searchInput" placeholder="Nhập tên tài liệu...">
-
-<button onclick="searchDoc()">
-Tìm Kiếm
-</button>
-
+<input type="text" id="searchInput" placeholder="Nhập tên môn học hoặc tài liệu...">
+<button onclick="searchDoc()">Tìm Kiếm</button>
+</div>
 </div>
 
+<div id="noResult" class="no-result">
+Không tìm thấy tài liệu phù hợp!
 </div>
 
-<div class="title">
-📚 Tài Liệu Nổi Bật
-</div>
+<section class="subject">
+<div class="title">📐 MÔN TOÁN</div>
 
-<div class="docs" id="docs">
+<div class="docs">
 
 <div class="doc">
-<h3>Toán 7</h3>
-<p> 405 Bài tập toán lớp 7.</p>
-<a href="https://drive.google.com/file/d/1-93_hVJqXCBsyddoc0JdtEsWyiJxnDlw/view?usp=sharing">Xem tài liệu</a>
+<span class="tag">TOÁN 7</span>
+<h3>405 Bài tập Toán lớp 7</h3>
+<p>Tổng hợp 405 bài tập giúp học sinh lớp 7 củng cố kiến thức và rèn luyện kỹ năng giải toán.</p>
+<a href="https://drive.google.com/file/d/1-93_hVJqXCBsyddoc0JdtEsWyiJxnDlw/view?usp=sharing" target="_blank">Xem tài liệu</a>
 </div>
 
 <div class="doc">
-<h3>Văn 9</h3>
-<p>40 ĐỀ THI VÀO 10 MÔN NGỮ VĂN SƯU TẦM</p>
-<a href="https://drive.google.com/file/d/1EC666xvv25dcyogg_nLZj43XCDBR7l_8/view">Xem tài liệu</a>
+<span class="tag">TOÁN 8</span>
+<h3>Chuyên đề bồi dưỡng học sinh giỏi Toán 8</h3>
+<p>Tuyển chọn các chuyên đề Đại số dành cho học sinh lớp 8 ôn tập và nâng cao kiến thức.</p>
+<a href="https://drive.google.com/file/d/1eRyJiCouU3piROVwQGOR_MiJVD4oRUf1/view" target="_blank">Xem tài liệu</a>
+</div>
+
+</div>
+</section>
+
+<section class="subject">
+<div class="title">📖 MÔN NGỮ VĂN</div>
+
+<div class="docs">
+
+<div class="doc">
+<span class="tag">NGỮ VĂN 9</span>
+<h3>40 đề thi vào lớp 10 môn Ngữ văn</h3>
+<p>Tổng hợp 40 đề thi tuyển sinh vào lớp 10 giúp học sinh luyện tập và chuẩn bị cho kỳ thi.</p>
+<a href="https://drive.google.com/file/d/1EC666xvv25dcyogg_nLZj43XCDBR7l_8/view" target="_blank">Xem tài liệu</a>
 </div>
 
 <div class="doc">
-<h3>Tin học</h3>
-<p>GIÁO TRÌNH LẬP TRÌNH SCRATCH CƠ BẢN</p>
-<a href="https://drive.google.com/file/d/1TNp_Vf9et3L2nwLvtO5W-a50DRfnYlTT/view">Xem tài liệu</a>
+<span class="tag">NGỮ VĂN THCS</span>
+<h3>20 truyện hiện đại - Rèn kỹ năng phân tích truyện</h3>
+<p>Tuyển tập truyện hiện đại giúp học sinh rèn luyện kỹ năng đọc hiểu và phân tích tác phẩm văn học.</p>
+<a href="https://drive.google.com/file/d/1_QoV5jXHcqreolf-_CmhzugzKd3kFNn9/view" target="_blank">Xem tài liệu</a>
 </div>
+
+</div>
+</section>
+
+<section class="subject">
+<div class="title">🌍 MÔN TIẾNG ANH</div>
+
+<div class="docs">
 
 <div class="doc">
-<h3>Tiếng Anh </h3>
-<p>NGỮ PHÁP TIẾNG ANH THCS</p>
-<a href="https://drive.google.com/file/d/1xVZ6jl2fPXHNK_NdwZKYuFFwz722Egsa/view">Xem tài liệu</a>
+<span class="tag">TIẾNG ANH THCS</span>
+<h3>Ngữ pháp Tiếng Anh THCS</h3>
+<p>Tổng hợp các kiến thức ngữ pháp Tiếng Anh cơ bản dành cho học sinh trung học cơ sở.</p>
+<a href="https://drive.google.com/file/d/1xVZ6jl2fPXHNK_NdwZKYuFFwz722Egsa/view" target="_blank">Xem tài liệu</a>
 </div>
+
+</div>
+</section>
+
+<section class="subject">
+<div class="title">💻 MÔN TIN HỌC</div>
+
+<div class="docs">
 
 <div class="doc">
-<h3>Toán 8</h3>
-<p>Tuyển chọn các chuyên đề bồi dưỡng HSG Toán 8 Đại số</p>
-<a href="https://drive.google.com/file/d/1eRyJiCouU3piROVwQGOR_MiJVD4oRUf1/view">Xem tài liệu</a>
-</div>
-
-<div class="doc">
-<h3>Ngữ Văn</h3>
-<p>20 TRUYỆN HIỆN ĐẠI_RÈN KĨ NĂNG PHÂN TÍCH TRUYỆN</p>
-<a href="https://drive.google.com/file/d/1_QoV5jXHcqreolf-_CmhzugzKd3kFNn9/view">Xem tài liệu</a>
+<span class="tag">TIN HỌC THCS</span>
+<h3>Giáo trình lập trình Scratch cơ bản</h3>
+<p>Giới thiệu kiến thức lập trình Scratch, giúp học sinh làm quen với tư duy lập trình và sáng tạo trò chơi.</p>
+<a href="https://drive.google.com/file/d/1TNp_Vf9et3L2nwLvtO5W-a50DRfnYlTT/view" target="_blank">Xem tài liệu</a>
 </div>
 
 </div>
+</section>
 
 </div>
+
+<footer>
+© 2026 - KHO TÀI LIỆU HỌC TẬP THCS
+<br><br>
+Học tập - Sáng tạo - Phát triển
+</footer>
 
 <script>
-
 function searchDoc(){
 
-let input=document.getElementById("searchInput").value.toLowerCase();
+let input=document.getElementById("searchInput").value
+.toLowerCase().trim();
 
 let docs=document.querySelectorAll(".doc");
+let subjects=document.querySelectorAll(".subject");
+let count=0;
 
 docs.forEach(doc=>{
 
@@ -259,14 +321,33 @@ let text=doc.innerText.toLowerCase();
 
 if(text.includes(input)){
 doc.style.display="block";
+count++;
 }else{
 doc.style.display="none";
 }
 
 });
 
+subjects.forEach(subject=>{
+
+let visible=subject.querySelectorAll(".doc");
+let hasDoc=false;
+
+visible.forEach(doc=>{
+if(doc.style.display!=="none"){
+hasDoc=true;
+}
+});
+
+subject.style.display=hasDoc?"block":"none";
+
+});
+
+document.getElementById("noResult").style.display=
+count===0?"block":"none";
 }
 
+document.getElementById("searchInput").addEventListener("input",searchDoc);
 </script>
 
 </body>

@@ -826,107 +826,109 @@ Hãy bấm BẮT ĐẦU để bước vào hành trình Công nghệ 7!
 
 <script>
 
+
 const questionBank=[
 
-["Công nghệ là gì?",["Tập hợp kiến thức, phương pháp và công cụ để giải quyết vấn đề","Một loại cây trồng","Một môn thể thao","Một loại thức ăn"],0],
+["Công nghệ là gì?",["Một loại cây trồng","Tập hợp kiến thức, phương pháp và công cụ để giải quyết vấn đề","Một môn thể thao","Một loại thức ăn"],1],
 
-["Trồng trọt là ngành sản xuất gì?",["Sản phẩm từ cây trồng","Sản phẩm từ kim loại","Sản phẩm từ máy tính","Sản phẩm từ đá"],0],
+["Trồng trọt là ngành sản xuất gì?",["Sản phẩm từ kim loại","Sản phẩm từ máy tính","Sản phẩm từ cây trồng","Sản phẩm từ đá"],2],
 
-["Đất trồng có vai trò gì đối với cây?",["Cung cấp nước, chất dinh dưỡng và giúp cây đứng vững","Chỉ cung cấp ánh sáng","Chỉ cung cấp oxygen","Chỉ tạo nhiệt"],0],
+["Đất trồng có vai trò gì đối với cây?",["Chỉ cung cấp ánh sáng","Chỉ cung cấp oxygen","Chỉ tạo nhiệt","Cung cấp nước, chất dinh dưỡng và giúp cây đứng vững"],3],
 
 ["Thành phần nào của đất cung cấp chất dinh dưỡng cho cây?",["Chất khoáng","Ánh sáng","Không khí duy nhất","Âm thanh"],0],
 
-["Đất trồng gồm những thành phần chính nào?",["Phần rắn, phần lỏng và phần khí","Nước và ánh sáng","Đất và đá","Cát và sỏi"],0],
+["Đất trồng gồm những thành phần chính nào?",["Nước và ánh sáng","Phần rắn, phần lỏng và phần khí","Đất và đá","Cát và sỏi"],1],
 
-["Độ phì nhiêu của đất là khả năng của đất:",["Cung cấp nước, chất dinh dưỡng và các điều kiện cần thiết cho cây","Chỉ giữ nước","Chỉ giữ không khí","Chỉ chứa cát"],0],
+["Độ phì nhiêu của đất là khả năng của đất:",["Chỉ giữ nước","Chỉ giữ không khí","Cung cấp nước, chất dinh dưỡng và các điều kiện cần thiết cho cây","Chỉ chứa cát"],2],
 
-["Biện pháp nào giúp cải tạo đất?",["Bón phân hợp lí","Xả rác lên đất","Đốt đất","Đổ dầu xuống đất"],0],
+["Biện pháp nào giúp cải tạo đất?",["Xả rác lên đất","Đốt đất","Đổ dầu xuống đất","Bón phân hợp lí"],3],
 
 ["Phân bón có tác dụng chủ yếu gì?",["Cung cấp chất dinh dưỡng cho cây","Làm cây không cần nước","Thay thế ánh sáng","Làm đất biến thành đá"],0],
 
-["Phân hữu cơ được tạo ra chủ yếu từ:",["Chất hữu cơ có nguồn gốc động vật và thực vật","Kim loại","Nhựa","Thủy tinh"],0],
+["Phân hữu cơ được tạo ra chủ yếu từ:",["Kim loại","Chất hữu cơ có nguồn gốc động vật và thực vật","Nhựa","Thủy tinh"],1],
 
-["Phân hóa học thường có đặc điểm:",["Chứa các chất dinh dưỡng ở dạng dễ sử dụng cho cây","Không chứa chất dinh dưỡng","Chỉ làm đất khô","Không có tác dụng với cây"],0],
+["Phân hóa học thường có đặc điểm:",["Không chứa chất dinh dưỡng","Chỉ làm đất khô","Chứa các chất dinh dưỡng ở dạng dễ sử dụng cho cây","Không có tác dụng với cây"],2],
 
-["Giống cây trồng có vai trò gì?",["Quyết định năng suất và chất lượng cây trồng","Làm đất cứng hơn","Thay thế phân bón hoàn toàn","Ngăn cây quang hợp"],0],
+["Giống cây trồng có vai trò gì?",["Làm đất cứng hơn","Thay thế phân bón hoàn toàn","Ngăn cây quang hợp","Quyết định năng suất và chất lượng cây trồng"],3],
 
 ["Gieo trồng đúng thời vụ giúp:",["Cây sinh trưởng và phát triển thuận lợi","Cây không cần nước","Cây không cần ánh sáng","Đất không cần chăm sóc"],0],
 
-["Một trong những phương pháp gieo trồng phổ biến là:",["Gieo hạt","Đổ đá","Gieo kim loại","Trồng bằng nhựa"],0],
+["Một trong những phương pháp gieo trồng phổ biến là:",["Đổ đá","Gieo hạt","Gieo kim loại","Trồng bằng nhựa"],1],
 
-["Chăm sóc cây trồng bao gồm:",["Tưới nước, bón phân, làm cỏ và phòng trừ sâu bệnh","Chỉ tưới nước","Chỉ thu hoạch","Chỉ cắt lá"],0],
+["Chăm sóc cây trồng bao gồm:",["Chỉ tưới nước","Chỉ thu hoạch","Tưới nước, bón phân, làm cỏ và phòng trừ sâu bệnh","Chỉ cắt lá"],2],
 
-["Tưới nước cho cây nhằm mục đích:",["Cung cấp nước cần thiết cho cây","Làm cây không cần ánh sáng","Thay thế đất","Diệt tất cả côn trùng"],0],
+["Tưới nước cho cây nhằm mục đích:",["Làm cây không cần ánh sáng","Thay thế đất","Diệt tất cả côn trùng","Cung cấp nước cần thiết cho cây"],3],
 
 ["Làm cỏ có tác dụng:",["Hạn chế cỏ dại cạnh tranh chất dinh dưỡng với cây","Làm cây không cần phân","Tăng sâu bệnh","Làm đất mất nước hoàn toàn"],0],
 
-["Sâu bệnh gây hại cho cây trồng có thể làm:",["Giảm năng suất và chất lượng nông sản","Tăng năng suất trong mọi trường hợp","Cây phát triển nhanh hơn","Đất trở nên màu mỡ hơn"],0],
+["Sâu bệnh gây hại cho cây trồng có thể làm:",["Tăng năng suất trong mọi trường hợp","Giảm năng suất và chất lượng nông sản","Cây phát triển nhanh hơn","Đất trở nên màu mỡ hơn"],1],
 
-["Biện pháp phòng trừ sâu bệnh an toàn là:",["Sử dụng biện pháp phù hợp và đúng hướng dẫn","Phun thuốc tùy ý","Tăng liều thuốc","Không cần kiểm tra sâu bệnh"],0],
+["Biện pháp phòng trừ sâu bệnh an toàn là:",["Phun thuốc tùy ý","Tăng liều thuốc","Sử dụng biện pháp phù hợp và đúng hướng dẫn","Không cần kiểm tra sâu bệnh"],2],
 
-["Thu hoạch đúng thời điểm giúp:",["Đảm bảo năng suất và chất lượng nông sản","Làm cây tiếp tục ra quả mãi","Làm đất tốt hơn","Loại bỏ hoàn toàn sâu bệnh"],0],
+["Thu hoạch đúng thời điểm giúp:",["Làm cây tiếp tục ra quả mãi","Làm đất tốt hơn","Loại bỏ hoàn toàn sâu bệnh","Đảm bảo năng suất và chất lượng nông sản"],3],
 
 ["Bảo quản nông sản nhằm mục đích:",["Hạn chế hao hụt và giữ chất lượng sản phẩm","Làm nông sản nhanh hỏng","Tăng độ ẩm tùy ý","Làm mất chất dinh dưỡng"],0],
 
-["Chăn nuôi là ngành sản xuất:",["Vật nuôi","Cây trồng","Máy móc","Khoáng sản"],0],
+["Chăn nuôi là ngành sản xuất:",["Cây trồng","Vật nuôi","Máy móc","Khoáng sản"],1],
 
-["Vật nuôi cung cấp cho con người:",["Thịt, trứng, sữa và nhiều sản phẩm khác","Chỉ nước","Chỉ gỗ","Chỉ kim loại"],0],
+["Vật nuôi cung cấp cho con người:",["Chỉ nước","Chỉ gỗ","Thịt, trứng, sữa và nhiều sản phẩm khác","Chỉ kim loại"],2],
 
-["Thức ăn chăn nuôi có vai trò:",["Cung cấp chất dinh dưỡng và năng lượng cho vật nuôi","Chỉ tạo màu lông","Làm vật nuôi không cần nước","Thay thế chuồng nuôi"],0],
+["Thức ăn chăn nuôi có vai trò:",["Chỉ tạo màu lông","Làm vật nuôi không cần nước","Thay thế chuồng nuôi","Cung cấp chất dinh dưỡng và năng lượng cho vật nuôi"],3],
 
 ["Chuồng nuôi cần đảm bảo:",["Sạch sẽ, thông thoáng và phù hợp với vật nuôi","Luôn đóng kín","Ẩm ướt","Không cần vệ sinh"],0],
 
-["Vệ sinh chuồng nuôi giúp:",["Hạn chế mầm bệnh và bảo vệ sức khỏe vật nuôi","Làm vật nuôi đói","Tăng sâu bệnh","Giảm chất lượng vật nuôi"],0],
+["Vệ sinh chuồng nuôi giúp:",["Làm vật nuôi đói","Hạn chế mầm bệnh và bảo vệ sức khỏe vật nuôi","Tăng sâu bệnh","Giảm chất lượng vật nuôi"],1],
 
-["Nuôi dưỡng vật nuôi cần chú ý:",["Cung cấp đủ thức ăn, nước uống và chăm sóc phù hợp","Chỉ cho ăn khi vật nuôi đói","Không cần nước","Không cần vệ sinh"],0],
+["Nuôi dưỡng vật nuôi cần chú ý:",["Chỉ cho ăn khi vật nuôi đói","Không cần nước","Cung cấp đủ thức ăn, nước uống và chăm sóc phù hợp","Không cần vệ sinh"],2],
 
-["Thủy sản là các sinh vật sống chủ yếu trong:",["Môi trường nước","Môi trường sa mạc","Môi trường khô","Môi trường đá"],0],
+["Thủy sản là các sinh vật sống chủ yếu trong:",["Môi trường sa mạc","Môi trường khô","Môi trường đá","Môi trường nước"],3],
 
 ["Đối tượng thủy sản phổ biến là:",["Cá, tôm, cua","Gà, vịt, ngan","Lợn, bò, dê","Chó, mèo"],0],
 
-["Môi trường nuôi thủy sản cần:",["Sạch, phù hợp với đặc điểm của vật nuôi","Có nhiều rác","Thiếu oxygen","Ô nhiễm nặng"],0],
+["Môi trường nuôi thủy sản cần:",["Có nhiều rác","Sạch, phù hợp với đặc điểm của vật nuôi","Thiếu oxygen","Ô nhiễm nặng"],1],
 
-["Rừng có vai trò nào sau đây?",["Bảo vệ đất, nước và điều hòa khí hậu","Làm tăng xói mòn","Làm ô nhiễm không khí","Làm giảm đa dạng sinh học"],0],
+["Rừng có vai trò nào sau đây?",["Làm tăng xói mòn","Làm ô nhiễm không khí","Bảo vệ đất, nước và điều hòa khí hậu","Làm giảm đa dạng sinh học"],2],
 
-["Rừng sản xuất chủ yếu được sử dụng để:",["Cung cấp gỗ và các lâm sản khác","Chỉ làm nơi ở","Chỉ nuôi cá","Chỉ trồng rau"],0],
+["Rừng sản xuất chủ yếu được sử dụng để:",["Chỉ làm nơi ở","Chỉ nuôi cá","Chỉ trồng rau","Cung cấp gỗ và các lâm sản khác"],3],
 
 ["Trồng cây gây rừng có tác dụng:",["Tăng diện tích rừng và bảo vệ môi trường","Làm giảm oxygen","Tăng xói mòn","Làm mất đất"],0],
 
-["Khai thác rừng cần thực hiện như thế nào?",["Hợp lí và gắn với bảo vệ, phát triển rừng","Chặt phá tùy ý","Chặt toàn bộ rừng","Không cần trồng lại"],0],
+["Khai thác rừng cần thực hiện như thế nào?",["Chặt phá tùy ý","Hợp lí và gắn với bảo vệ, phát triển rừng","Chặt toàn bộ rừng","Không cần trồng lại"],1],
 
-["Sử dụng tài nguyên rừng bền vững là:",["Khai thác hợp lí đồng thời bảo vệ và phát triển rừng","Khai thác càng nhiều càng tốt","Không cần bảo vệ rừng","Đốt rừng để lấy đất"],0],
+["Sử dụng tài nguyên rừng bền vững là:",["Khai thác càng nhiều càng tốt","Không cần bảo vệ rừng","Khai thác hợp lí đồng thời bảo vệ và phát triển rừng","Đốt rừng để lấy đất"],2],
 
-["Máy nông nghiệp giúp người nông dân:",["Tăng năng suất và giảm sức lao động","Không cần chăm sóc cây","Không cần đất","Không cần nước"],0],
+["Máy nông nghiệp giúp người nông dân:",["Không cần chăm sóc cây","Không cần đất","Không cần nước","Tăng năng suất và giảm sức lao động"],3],
 
 ["Máy cày dùng để:",["Làm đất","Thu hoạch lúa","Vắt sữa","Phun nước"],0],
 
-["Máy gặt dùng để:",["Thu hoạch cây trồng","Cày đất","Gieo hạt","Tưới nước"],0],
+["Máy gặt dùng để:",["Cày đất","Thu hoạch cây trồng","Gieo hạt","Tưới nước"],1],
 
-["Máy bơm nước trong nông nghiệp dùng để:",["Đưa nước phục vụ tưới tiêu","Cày đất","Thu hoạch","Phun thuốc duy nhất"],0],
+["Máy bơm nước trong nông nghiệp dùng để:",["Cày đất","Thu hoạch","Đưa nước phục vụ tưới tiêu","Phun thuốc duy nhất"],2],
 
-["Cơ giới hóa nông nghiệp giúp:",["Giảm sức lao động và nâng cao hiệu quả sản xuất","Làm giảm năng suất","Tăng lao động thủ công","Làm cây không cần chăm sóc"],0],
+["Cơ giới hóa nông nghiệp giúp:",["Làm giảm năng suất","Tăng lao động thủ công","Làm cây không cần chăm sóc","Giảm sức lao động và nâng cao hiệu quả sản xuất"],3],
 
 ["An toàn lao động khi sử dụng máy nông nghiệp cần:",["Tuân thủ hướng dẫn và sử dụng thiết bị bảo hộ phù hợp","Tự ý tháo bộ phận bảo vệ","Vận hành khi chưa biết cách sử dụng","Đùa nghịch gần máy"],0],
 
-["Nhà ở có vai trò gì?",["Nơi ở và sinh hoạt của con người","Nơi chỉ để chứa đồ","Nơi chỉ để làm việc","Nơi chỉ để trồng cây"],0],
+["Nhà ở có vai trò gì?",["Nơi chỉ để chứa đồ","Nơi ở và sinh hoạt của con người","Nơi chỉ để làm việc","Nơi chỉ để trồng cây"],1],
 
-["Nhà ở cần đáp ứng những yêu cầu nào?",["An toàn, tiện nghi và phù hợp với điều kiện sống","Chỉ cần đẹp","Chỉ cần lớn","Không cần thông thoáng"],0],
+["Nhà ở cần đáp ứng những yêu cầu nào?",["Chỉ cần đẹp","Chỉ cần lớn","An toàn, tiện nghi và phù hợp với điều kiện sống","Không cần thông thoáng"],2],
 
-["Sử dụng năng lượng tiết kiệm trong gia đình là:",["Tắt thiết bị khi không sử dụng","Bật đèn cả ngày","Mở điều hòa khi không có người","Để vòi nước chảy liên tục"],0],
+["Sử dụng năng lượng tiết kiệm trong gia đình là:",["Bật đèn cả ngày","Mở điều hòa khi không có người","Để vòi nước chảy liên tục","Tắt thiết bị khi không sử dụng"],3],
 
 ["Thiết bị nào giúp tiết kiệm điện hơn?",["Đèn LED","Bóng đèn cũ tiêu thụ nhiều điện","Thiết bị hỏng","Thiết bị không có công tắc"],0],
 
-["Bảo quản thực phẩm đúng cách giúp:",["Giữ chất lượng và hạn chế hư hỏng","Làm thực phẩm nhanh hỏng","Tăng vi khuẩn","Mất chất dinh dưỡng hoàn toàn"],0],
+["Bảo quản thực phẩm đúng cách giúp:",["Làm thực phẩm nhanh hỏng","Giữ chất lượng và hạn chế hư hỏng","Tăng vi khuẩn","Mất chất dinh dưỡng hoàn toàn"],1],
 
-["Thực phẩm cần được bảo quản ở nhiệt độ phù hợp để:",["Hạn chế sự phát triển của vi sinh vật gây hư hỏng","Tăng vi khuẩn","Làm thực phẩm biến thành nước","Tăng độ ôi thiu"],0],
+["Thực phẩm cần được bảo quản ở nhiệt độ phù hợp để:",["Tăng vi khuẩn","Làm thực phẩm biến thành nước","Hạn chế sự phát triển của vi sinh vật gây hư hỏng","Tăng độ ôi thiu"],2],
 
-["Công nghệ có vai trò quan trọng trong sản xuất vì:",["Giúp nâng cao năng suất, chất lượng và hiệu quả","Làm giảm mọi hoạt động sản xuất","Không liên quan đến đời sống","Chỉ dùng để giải trí"],0],
+["Công nghệ có vai trò quan trọng trong sản xuất vì:",["Làm giảm mọi hoạt động sản xuất","Không liên quan đến đời sống","Chỉ dùng để giải trí","Giúp nâng cao năng suất, chất lượng và hiệu quả"],3],
 
 ["Khi sử dụng thiết bị công nghệ, cần:",["Đọc hướng dẫn và sử dụng đúng cách","Tự ý tháo lắp","Sử dụng khi thiết bị hỏng","Không cần quan tâm an toàn"],0],
 
-["Bảo vệ môi trường trong sản xuất nông nghiệp cần:",["Sử dụng tài nguyên hợp lí và hạn chế chất thải gây ô nhiễm","Xả chất thải xuống sông","Đốt rác tùy ý","Sử dụng hóa chất không kiểm soát"],0]
+["Bảo vệ môi trường trong sản xuất nông nghiệp cần:",["Xả chất thải xuống sông","Sử dụng tài nguyên hợp lí và hạn chế chất thải gây ô nhiễm","Đốt rác tùy ý","Sử dụng hóa chất không kiểm soát"],1]
 
 ];
+
 
 let gameQuestions=[];
 let currentQuestion=0;

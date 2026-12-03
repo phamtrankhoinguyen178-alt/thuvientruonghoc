@@ -639,69 +639,71 @@ Hãy bấm BẮT ĐẦU để khám phá thế giới Tin học!
 
 <script>
 
+
 const questionBank=[
 
-["Máy tính điện tử đầu tiên có tên là gì?",["ENIAC","Internet","Windows","Google"],0],
+["Máy tính điện tử đầu tiên có tên là gì?",["Internet","Windows","ENIAC","Google"],2],
 
-["CPU là bộ phận nào của máy tính?",["Bộ nhớ","Bộ xử lí trung tâm","Màn hình","Bàn phím"],1],
+["CPU là bộ phận nào của máy tính?",["Bộ xử lí trung tâm","Màn hình","Bộ nhớ","Bàn phím"],0],
 
-["Thiết bị nào dùng để nhập dữ liệu vào máy tính?",["Màn hình","Loa","Bàn phím","Máy in"],2],
+["Thiết bị nào dùng để nhập dữ liệu vào máy tính?",["Màn hình","Loa","Máy in","Bàn phím"],3],
 
-["Thiết bị nào dùng để hiển thị thông tin?",["Bàn phím","Chuột","Màn hình","Micro"],2],
+["Thiết bị nào dùng để hiển thị thông tin?",["Bàn phím","Chuột","Micro","Màn hình"],3],
 
-["Chuột máy tính thuộc nhóm thiết bị nào?",["Thiết bị vào","Thiết bị ra","Thiết bị lưu trữ","Phần mềm"],0],
+["Chuột máy tính thuộc nhóm thiết bị nào?",["Thiết bị ra","Thiết bị lưu trữ","Thiết bị vào","Phần mềm"],2],
 
 ["Bàn phím dùng để làm gì?",["In tài liệu","Nhập dữ liệu","Phát âm thanh","Hiển thị hình ảnh"],1],
 
-["Phần mềm là gì?",["Các chương trình chạy trên máy tính","Màn hình máy tính","Bàn phím","Dây điện"],0],
+["Phần mềm là gì?",["Màn hình máy tính","Các chương trình chạy trên máy tính","Bàn phím","Dây điện"],1],
 
-["Hệ điều hành là gì?",["Một trò chơi","Phần mềm quản lí và điều khiển máy tính","Một thiết bị","Một loại virus"],1],
+["Hệ điều hành là gì?",["Một trò chơi","Một thiết bị","Một loại virus","Phần mềm quản lí và điều khiển máy tính"],3],
 
-["Windows là gì?",["Một hệ điều hành","Một bàn phím","Một trình duyệt","Một con chuột"],0],
+["Windows là gì?",["Một bàn phím","Một trình duyệt","Một hệ điều hành","Một con chuột"],2],
 
-["Internet là gì?",["Mạng máy tính toàn cầu","Một trò chơi","Một phần mềm vẽ","Một thiết bị"],0],
+["Internet là gì?",["Một trò chơi","Mạng máy tính toàn cầu","Một phần mềm vẽ","Một thiết bị"],1],
 
-["Google Chrome là gì?",["Trình duyệt web","Hệ điều hành","CPU","Bàn phím"],0],
+["Google Chrome là gì?",["Hệ điều hành","CPU","Bàn phím","Trình duyệt web"],3],
 
-["Thông tin có thể được biểu diễn dưới dạng nào?",["Văn bản","Hình ảnh","Âm thanh","Cả ba đáp án trên"],3],
+["Thông tin có thể được biểu diễn dưới dạng nào?",["Cả ba đáp án trên","Văn bản","Hình ảnh","Âm thanh"],0],
 
-["Thiết bị nào dùng để in tài liệu?",["Máy in","Chuột","CPU","Màn hình"],0],
+["Thiết bị nào dùng để in tài liệu?",["Chuột","CPU","Máy in","Màn hình"],2],
 
-["Thiết bị nào dùng để nghe âm thanh?",["Loa","Bàn phím","Máy in","Chuột"],0],
+["Thiết bị nào dùng để nghe âm thanh?",["Bàn phím","Loa","Máy in","Chuột"],1],
 
-["USB thường dùng để làm gì?",["Lưu trữ và truyền dữ liệu","Hiển thị hình ảnh","Gõ văn bản","Phát âm thanh"],0],
+["USB thường dùng để làm gì?",["Hiển thị hình ảnh","Gõ văn bản","Phát âm thanh","Lưu trữ và truyền dữ liệu"],3],
 
 ["Tệp tin là gì?",["Đơn vị lưu trữ thông tin","Một thiết bị","Một loại máy tính","Một hệ điều hành"],0],
 
-["Thư mục dùng để làm gì?",["Chứa và sắp xếp các tệp","Phát nhạc","In tài liệu","Kết nối Internet"],0],
+["Thư mục dùng để làm gì?",["Phát nhạc","In tài liệu","Chứa và sắp xếp các tệp","Kết nối Internet"],2],
 
-["Virus máy tính có thể làm gì?",["Gây hại cho dữ liệu và máy tính","Tăng tốc máy tính","Làm màn hình đẹp hơn","Tạo điện"],0],
+["Virus máy tính có thể làm gì?",["Tăng tốc máy tính","Gây hại cho dữ liệu và máy tính","Làm màn hình đẹp hơn","Tạo điện"],1],
 
-["Mật khẩu dùng để làm gì?",["Bảo vệ tài khoản và dữ liệu","Tăng âm lượng","Tắt màn hình","In tài liệu"],0],
+["Mật khẩu dùng để làm gì?",["Tăng âm lượng","Tắt màn hình","In tài liệu","Bảo vệ tài khoản và dữ liệu"],3],
 
-["Mật khẩu nào an toàn hơn?",["123456","password","Nguyen@2026#A7","111111"],2],
+["Mật khẩu nào an toàn hơn?",["123456","Nguyen@2026#A7","password","111111"],1],
 
-["Khi sử dụng Internet, chúng ta nên làm gì?",["Bảo vệ thông tin cá nhân","Chia sẻ mật khẩu","Tin mọi thông tin","Mở mọi liên kết"],0],
+["Khi sử dụng Internet, chúng ta nên làm gì?",["Chia sẻ mật khẩu","Tin mọi thông tin","Bảo vệ thông tin cá nhân","Mở mọi liên kết"],2],
 
 ["Dữ liệu cá nhân gồm thông tin nào?",["Họ tên","Địa chỉ","Số điện thoại","Tất cả các đáp án trên"],3],
 
-["Scratch là phần mềm dùng để làm gì?",["Lập trình trực quan","Soạn văn bản","Nghe nhạc","Chỉnh sửa ảnh"],0],
+["Scratch là phần mềm dùng để làm gì?",["Soạn văn bản","Nghe nhạc","Chỉnh sửa ảnh","Lập trình trực quan"],3],
 
-["Thuật toán là gì?",["Các bước giải quyết một vấn đề","Một thiết bị","Một trò chơi","Một loại máy tính"],0],
+["Thuật toán là gì?",["Một thiết bị","Các bước giải quyết một vấn đề","Một trò chơi","Một loại máy tính"],1],
 
-["Lập trình là gì?",["Viết chương trình để máy tính thực hiện nhiệm vụ","Gõ văn bản","Xem phim","Nghe nhạc"],0],
+["Lập trình là gì?",["Gõ văn bản","Xem phim","Viết chương trình để máy tính thực hiện nhiệm vụ","Nghe nhạc"],2],
 
-["Biểu tượng nào thường dùng để lưu tệp?",["💾","🔊","🖨️","🔍"],0],
+["Biểu tượng nào thường dùng để lưu tệp?",["🔊","🖨️","🔍","💾"],3],
 
-["Phím Enter thường dùng để làm gì?",["Xác nhận hoặc xuống dòng","Xóa dữ liệu","Tắt máy","Sao chép"],0],
+["Phím Enter thường dùng để làm gì?",["Xóa dữ liệu","Xác nhận hoặc xuống dòng","Tắt máy","Sao chép"],1],
 
 ["Phím Space dùng để làm gì?",["Tạo khoảng trắng","Xóa chữ","In văn bản","Lưu tệp"],0],
 
-["Ctrl + C thường dùng để làm gì?",["Sao chép","Dán","Cắt","Lưu"],0],
+["Ctrl + C thường dùng để làm gì?",["Dán","Cắt","Sao chép","Lưu"],2],
 
 ["Ctrl + V thường dùng để làm gì?",["Sao chép","Dán","Cắt","Xóa"],1]
 
 ];
+
 
 let gameQuestions=[];
 let currentQuestion=0;

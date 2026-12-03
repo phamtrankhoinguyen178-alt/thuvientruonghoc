@@ -534,109 +534,110 @@ Hãy bấm BẮT ĐẦU để khám phá thế giới Tin học!
 
 <script>
 
+
 const questionBank=[
 
 ["Thông tin số là gì?",["Thông tin được biểu diễn và lưu trữ dưới dạng số","Thông tin chỉ có trên giấy","Thông tin không thể sao chép","Thông tin không thể chia sẻ"],0],
 
 ["Dữ liệu số có thể được lưu trữ ở đâu?",["Ổ cứng","USB","Dịch vụ lưu trữ đám mây","Tất cả các đáp án trên"],3],
 
-["Điện toán đám mây là gì?",["Cung cấp tài nguyên và dịch vụ máy tính qua Internet","Một loại bàn phím","Một phần mềm vẽ","Một thiết bị in"],0],
+["Điện toán đám mây là gì?",["Một loại bàn phím","Cung cấp tài nguyên và dịch vụ máy tính qua Internet","Một phần mềm vẽ","Một thiết bị in"],1],
 
-["Dịch vụ nào là dịch vụ lưu trữ đám mây?",["Google Drive","Microsoft Paint","Notepad","Calculator"],0],
+["Dịch vụ nào là dịch vụ lưu trữ đám mây?",["Microsoft Paint","Notepad","Calculator","Google Drive"],3],
 
-["Ưu điểm của lưu trữ đám mây là gì?",["Có thể truy cập dữ liệu từ nhiều thiết bị có Internet","Không cần bảo mật","Không cần tài khoản trong mọi trường hợp","Dữ liệu luôn miễn phí không giới hạn"],0],
+["Ưu điểm của lưu trữ đám mây là gì?",["Không cần bảo mật","Có thể truy cập dữ liệu từ nhiều thiết bị có Internet","Không cần tài khoản trong mọi trường hợp","Dữ liệu luôn miễn phí không giới hạn"],1],
 
-["AI là viết tắt của cụm từ nào?",["Artificial Intelligence","Automatic Internet","Advanced Information","Application Interface"],0],
+["AI là viết tắt của cụm từ nào?",["Automatic Internet","Advanced Information","Artificial Intelligence","Application Interface"],2],
 
-["Trí tuệ nhân tạo (AI) là gì?",["Công nghệ giúp máy tính thực hiện một số nhiệm vụ cần trí thông minh","Một thiết bị nhập dữ liệu","Một hệ điều hành","Một loại bộ nhớ"],0],
+["Trí tuệ nhân tạo (AI) là gì?",["Một thiết bị nhập dữ liệu","Một hệ điều hành","Một loại bộ nhớ","Công nghệ giúp máy tính thực hiện một số nhiệm vụ cần trí thông minh"],3],
 
 ["Ứng dụng nào sau đây có thể sử dụng AI?",["Nhận diện khuôn mặt","Dịch ngôn ngữ tự động","Trợ lý ảo","Tất cả các đáp án trên"],3],
 
-["Chatbot là gì?",["Chương trình có thể giao tiếp với người dùng","Thiết bị lưu trữ","Máy in","Bộ xử lí trung tâm"],0],
+["Chatbot là gì?",["Thiết bị lưu trữ","Chương trình có thể giao tiếp với người dùng","Máy in","Bộ xử lí trung tâm"],1],
 
-["Khi sử dụng công cụ AI, chúng ta cần làm gì?",["Kiểm tra và đánh giá thông tin AI cung cấp","Tin tưởng tuyệt đối mọi kết quả","Chia sẻ mọi dữ liệu cá nhân","Sao chép mà không kiểm tra"],0],
+["Khi sử dụng công cụ AI, chúng ta cần làm gì?",["Tin tưởng tuyệt đối mọi kết quả","Chia sẻ mọi dữ liệu cá nhân","Kiểm tra và đánh giá thông tin AI cung cấp","Sao chép mà không kiểm tra"],2],
 
 ["AI có thể hỗ trợ học tập bằng cách nào?",["Giải thích kiến thức và gợi ý cách học","Thay thế hoàn toàn việc học","Đảm bảo mọi câu trả lời đều đúng","Làm bài kiểm tra thay học sinh"],0],
 
 ["Rủi ro khi sử dụng AI là gì?",["Thông tin sai lệch","Thiên lệch dữ liệu","Vi phạm quyền riêng tư","Tất cả các đáp án trên"],3],
 
-["Internet vạn vật (IoT) là gì?",["Mạng lưới các thiết bị có khả năng kết nối và trao đổi dữ liệu","Một phần mềm soạn thảo","Một loại máy in","Một ngôn ngữ lập trình"],0],
+["Internet vạn vật (IoT) là gì?",["Một phần mềm soạn thảo","Một loại máy in","Mạng lưới các thiết bị có khả năng kết nối và trao đổi dữ liệu","Một ngôn ngữ lập trình"],2],
 
-["Thiết bị IoT thường có đặc điểm nào?",["Có khả năng kết nối mạng và trao đổi dữ liệu","Không sử dụng điện","Không có cảm biến","Chỉ hoạt động khi không có Internet"],0],
+["Thiết bị IoT thường có đặc điểm nào?",["Không sử dụng điện","Có khả năng kết nối mạng và trao đổi dữ liệu","Không có cảm biến","Chỉ hoạt động khi không có Internet"],1],
 
 ["Ví dụ nào sau đây là ứng dụng của IoT?",["Nhà thông minh","Đèn thông minh kết nối Internet","Đồng hồ thông minh","Tất cả các đáp án trên"],3],
 
-["Cảm biến trong hệ thống IoT dùng để làm gì?",["Thu thập thông tin từ môi trường","In tài liệu","Soạn văn bản","Lưu trữ hình ảnh trên giấy"],0],
+["Cảm biến trong hệ thống IoT dùng để làm gì?",["In tài liệu","Soạn văn bản","Thu thập thông tin từ môi trường","Lưu trữ hình ảnh trên giấy"],2],
 
-["Mạng máy tính là gì?",["Các máy tính và thiết bị được kết nối để trao đổi dữ liệu","Một máy tính độc lập","Một phần mềm vẽ","Một loại ổ cứng"],0],
+["Mạng máy tính là gì?",["Một máy tính độc lập","Một phần mềm vẽ","Một loại ổ cứng","Các máy tính và thiết bị được kết nối để trao đổi dữ liệu"],3],
 
 ["Giao thức HTTP thường được sử dụng trong lĩnh vực nào?",["Truyền tải dữ liệu trên Web","In tài liệu","Chỉnh sửa ảnh","Quản lí pin"],0],
 
-["URL là gì?",["Địa chỉ của tài nguyên trên Internet","Tên bộ xử lí","Một loại virus","Dung lượng bộ nhớ"],0],
+["URL là gì?",["Tên bộ xử lí","Một loại virus","Địa chỉ của tài nguyên trên Internet","Dung lượng bộ nhớ"],2],
 
-["Trình duyệt web dùng để làm gì?",["Truy cập và xem các trang web","Tăng dung lượng RAM","Sửa chữa phần cứng","Tạo nguồn điện"],0],
+["Trình duyệt web dùng để làm gì?",["Tăng dung lượng RAM","Truy cập và xem các trang web","Sửa chữa phần cứng","Tạo nguồn điện"],1],
 
-["Hành vi nào giúp bảo vệ tài khoản trực tuyến?",["Sử dụng mật khẩu mạnh và xác thực hai yếu tố","Dùng chung mật khẩu cho mọi tài khoản","Công khai mật khẩu","Nhấn mọi liên kết lạ"],0],
+["Hành vi nào giúp bảo vệ tài khoản trực tuyến?",["Dùng chung mật khẩu cho mọi tài khoản","Công khai mật khẩu","Nhấn mọi liên kết lạ","Sử dụng mật khẩu mạnh và xác thực hai yếu tố"],3],
 
 ["Xác thực hai yếu tố là gì?",["Sử dụng thêm một bước xác minh khi đăng nhập","Đăng nhập bằng hai tài khoản khác nhau","Đổi tên máy tính","Tắt mật khẩu"],0],
 
-["Phishing là hình thức tấn công nào?",["Lừa đảo nhằm lấy thông tin cá nhân","Nâng cấp máy tính","Sao lưu dữ liệu","Chống virus"],0],
+["Phishing là hình thức tấn công nào?",["Nâng cấp máy tính","Sao lưu dữ liệu","Lừa đảo nhằm lấy thông tin cá nhân","Chống virus"],2],
 
-["Khi nhận được email đáng ngờ yêu cầu cung cấp mật khẩu, em nên làm gì?",["Không cung cấp và kiểm tra nguồn gửi","Trả lời ngay","Gửi mật khẩu","Chuyển tiếp cho tất cả bạn bè"],0],
+["Khi nhận được email đáng ngờ yêu cầu cung cấp mật khẩu, em nên làm gì?",["Trả lời ngay","Không cung cấp và kiểm tra nguồn gửi","Gửi mật khẩu","Chuyển tiếp cho tất cả bạn bè"],1],
 
-["Phần mềm độc hại là gì?",["Phần mềm được tạo ra nhằm gây hại hoặc thực hiện hành vi trái phép","Phần mềm học tập","Phần mềm trình chiếu","Phần mềm diệt virus"],0],
+["Phần mềm độc hại là gì?",["Phần mềm học tập","Phần mềm trình chiếu","Phần mềm diệt virus","Phần mềm được tạo ra nhằm gây hại hoặc thực hiện hành vi trái phép"],3],
 
-["Ransomware là loại phần mềm độc hại có hành vi nào?",["Mã hóa dữ liệu và đòi tiền chuộc","Tăng tốc máy tính","Tạo bài trình chiếu","Chỉnh sửa ảnh"],0],
+["Ransomware là loại phần mềm độc hại có hành vi nào?",["Tăng tốc máy tính","Mã hóa dữ liệu và đòi tiền chuộc","Tạo bài trình chiếu","Chỉnh sửa ảnh"],1],
 
-["Sao lưu dữ liệu có tác dụng gì?",["Giúp khôi phục dữ liệu khi xảy ra sự cố","Làm tăng virus","Xóa tài khoản","Giảm độ an toàn"],0],
+["Sao lưu dữ liệu có tác dụng gì?",["Làm tăng virus","Xóa tài khoản","Giúp khôi phục dữ liệu khi xảy ra sự cố","Giảm độ an toàn"],2],
 
 ["Tường lửa (Firewall) có chức năng gì?",["Kiểm soát lưu lượng mạng để hỗ trợ bảo vệ hệ thống","Soạn thảo văn bản","Chỉnh sửa video","Tạo hình ảnh"],0],
 
-["Mật khẩu nào sau đây an toàn hơn?",["12345678","nguyen123","TinHoc@9#2026X","password"],2],
+["Mật khẩu nào sau đây an toàn hơn?",["12345678","nguyen123","password","TinHoc@9#2026X"],3],
 
-["Khi sử dụng Wi-Fi công cộng, em nên làm gì?",["Hạn chế truy cập tài khoản nhạy cảm và tránh giao dịch quan trọng","Chia sẻ mật khẩu","Tắt mọi biện pháp bảo mật","Tải mọi tệp đính kèm"],0],
+["Khi sử dụng Wi-Fi công cộng, em nên làm gì?",["Chia sẻ mật khẩu","Hạn chế truy cập tài khoản nhạy cảm và tránh giao dịch quan trọng","Tắt mọi biện pháp bảo mật","Tải mọi tệp đính kèm"],1],
 
-["Bản quyền tác giả bảo vệ điều gì?",["Quyền của người sáng tạo đối với tác phẩm","Tốc độ Internet","Dung lượng ổ cứng","Địa chỉ IP"],0],
+["Bản quyền tác giả bảo vệ điều gì?",["Tốc độ Internet","Dung lượng ổ cứng","Quyền của người sáng tạo đối với tác phẩm","Địa chỉ IP"],2],
 
 ["Hành vi nào thể hiện tôn trọng bản quyền?",["Ghi rõ nguồn khi sử dụng tài liệu phù hợp","Sao chép tác phẩm và nhận là của mình","Phát tán phần mềm lậu","Xóa tên tác giả"],0],
 
-["Giấy phép Creative Commons được dùng để làm gì?",["Quy định cách người khác được phép sử dụng tác phẩm","Bảo vệ máy tính khỏi virus","Tăng tốc mạng","Tạo mật khẩu"],0],
+["Giấy phép Creative Commons được dùng để làm gì?",["Bảo vệ máy tính khỏi virus","Tăng tốc mạng","Tạo mật khẩu","Quy định cách người khác được phép sử dụng tác phẩm"],3],
 
-["Dữ liệu lớn (Big Data) là gì?",["Tập dữ liệu có quy mô lớn và phức tạp cần công nghệ phù hợp để xử lí","Một tệp văn bản nhỏ","Một thiết bị nhập","Một loại bàn phím"],0],
+["Dữ liệu lớn (Big Data) là gì?",["Một tệp văn bản nhỏ","Tập dữ liệu có quy mô lớn và phức tạp cần công nghệ phù hợp để xử lí","Một thiết bị nhập","Một loại bàn phím"],1],
 
-["Phân tích dữ liệu giúp ích gì?",["Phát hiện xu hướng và hỗ trợ ra quyết định","Làm mất dữ liệu","Tắt máy tính","Xóa phần mềm"],0],
+["Phân tích dữ liệu giúp ích gì?",["Làm mất dữ liệu","Tắt máy tính","Phát hiện xu hướng và hỗ trợ ra quyết định","Xóa phần mềm"],2],
 
 ["Biểu đồ phù hợp để thể hiện sự thay đổi theo thời gian thường là gì?",["Biểu đồ đường","Biểu đồ tròn trong mọi trường hợp","Sơ đồ mạng","Bảng chữ cái"],0],
 
-["Trong bảng tính, hàm IF được dùng để làm gì?",["Kiểm tra điều kiện và trả về kết quả tương ứng","Tính tổng","Tìm giá trị lớn nhất","Đếm số trang"],0],
+["Trong bảng tính, hàm IF được dùng để làm gì?",["Tính tổng","Tìm giá trị lớn nhất","Đếm số trang","Kiểm tra điều kiện và trả về kết quả tương ứng"],3],
 
-["Hàm COUNT trong Excel có chức năng gì?",["Đếm số ô chứa dữ liệu số","Tính tổng","Tìm giá trị nhỏ nhất","Tạo biểu đồ"],0],
+["Hàm COUNT trong Excel có chức năng gì?",["Tính tổng","Đếm số ô chứa dữ liệu số","Tìm giá trị nhỏ nhất","Tạo biểu đồ"],1],
 
-["Hàm COUNTIF có chức năng gì?",["Đếm các ô thỏa mãn một điều kiện","Tính trung bình","Tìm giá trị lớn nhất","Nối văn bản"],0],
+["Hàm COUNTIF có chức năng gì?",["Tính trung bình","Tìm giá trị lớn nhất","Đếm các ô thỏa mãn một điều kiện","Nối văn bản"],2],
 
-["Địa chỉ ô tuyệt đối trong Excel có dạng nào?",["A1","$A$1","A$","1A"],1],
+["Địa chỉ ô tuyệt đối trong Excel có dạng nào?",["A1","A$","1A","$A$1"],3],
 
 ["Cơ sở dữ liệu quan hệ tổ chức dữ liệu chủ yếu dưới dạng nào?",["Các bảng có mối liên hệ với nhau","Các hình ảnh rời rạc","Các đoạn âm thanh","Các thư mục không liên quan"],0],
 
-["Khóa chính trong cơ sở dữ liệu có tác dụng gì?",["Xác định duy nhất mỗi bản ghi trong bảng","Trang trí bảng","Tăng kích thước dữ liệu","Xóa mọi bản ghi"],0],
+["Khóa chính trong cơ sở dữ liệu có tác dụng gì?",["Trang trí bảng","Tăng kích thước dữ liệu","Xác định duy nhất mỗi bản ghi trong bảng","Xóa mọi bản ghi"],2],
 
-["SQL là ngôn ngữ thường dùng để làm gì?",["Truy vấn và quản lí cơ sở dữ liệu","Chỉnh sửa ảnh","Thiết kế âm thanh","Tạo hiệu ứng video"],0],
+["SQL là ngôn ngữ thường dùng để làm gì?",["Chỉnh sửa ảnh","Truy vấn và quản lí cơ sở dữ liệu","Thiết kế âm thanh","Tạo hiệu ứng video"],1],
 
-["Thuật toán là gì?",["Dãy hữu hạn các bước giải quyết một vấn đề","Một thiết bị phần cứng","Một mạng xã hội","Một loại màn hình"],0],
+["Thuật toán là gì?",["Một thiết bị phần cứng","Một mạng xã hội","Một loại màn hình","Dãy hữu hạn các bước giải quyết một vấn đề"],3],
 
 ["Cấu trúc rẽ nhánh trong lập trình dùng để làm gì?",["Lựa chọn cách thực hiện dựa trên điều kiện","Lặp lại vô hạn","Lưu trữ dữ liệu","Tắt máy tính"],0],
 
-["Vòng lặp trong lập trình có tác dụng gì?",["Thực hiện lặp lại các lệnh","Xóa chương trình","Đổi tên biến","Tắt Internet"],0],
+["Vòng lặp trong lập trình có tác dụng gì?",["Xóa chương trình","Đổi tên biến","Thực hiện lặp lại các lệnh","Tắt Internet"],2],
 
-["Biến trong lập trình dùng để làm gì?",["Lưu trữ giá trị có thể thay đổi","Trang trí giao diện","Kết nối máy in","Hiển thị bàn phím"],0],
+["Biến trong lập trình dùng để làm gì?",["Trang trí giao diện","Lưu trữ giá trị có thể thay đổi","Kết nối máy in","Hiển thị bàn phím"],1],
 
-["Trong Scratch, khối lệnh nếu...thì thuộc nhóm nào?",["Điều khiển","Âm thanh","Hiển thị","Chuyển động"],0],
+["Trong Scratch, khối lệnh nếu...thì thuộc nhóm nào?",["Âm thanh","Hiển thị","Chuyển động","Điều khiển"],3],
 
 ["Ngôn ngữ lập trình Python có đặc điểm nào?",["Cú pháp tương đối dễ đọc và được sử dụng rộng rãi","Chỉ chạy trên máy tính bỏ túi","Không có biến","Không hỗ trợ xử lí dữ liệu"],0],
 
-["HTML chủ yếu được sử dụng để làm gì?",["Xây dựng cấu trúc nội dung trang web","Quản lí cơ sở dữ liệu quan hệ","Diệt virus","Tạo hệ điều hành"],0],
+["HTML chủ yếu được sử dụng để làm gì?",["Quản lí cơ sở dữ liệu quan hệ","Diệt virus","Xây dựng cấu trúc nội dung trang web","Tạo hệ điều hành"],2],
 
-["CSS được sử dụng để làm gì?",["Định dạng và trình bày giao diện trang web","Lưu trữ dữ liệu số","Quản lí phần cứng","Tạo kết nối điện"],0]
+["CSS được sử dụng để làm gì?",["Lưu trữ dữ liệu số","Định dạng và trình bày giao diện trang web","Quản lí phần cứng","Tạo kết nối điện"],1]
 
 ];
 

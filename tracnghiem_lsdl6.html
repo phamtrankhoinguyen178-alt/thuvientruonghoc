@@ -893,109 +893,112 @@ Hãy bắt đầu hành trình tìm nguồn nước!
 
 <script>
 
+
 const questionBank=[
 
-["Lịch sử là gì?",["Những gì đã diễn ra trong quá khứ","Những gì sẽ xảy ra","Những điều tưởng tượng","Những việc đang diễn ra"],0],
+["Lịch sử là gì?",["Những gì sẽ xảy ra","Những gì đã diễn ra trong quá khứ","Những điều tưởng tượng","Những việc đang diễn ra"],1],
 
-["Nguồn sử liệu nào là những di tích, đồ vật còn được lưu lại?",["Sử liệu hiện vật","Sử liệu truyền miệng","Sử liệu chữ viết","Sử liệu điện tử"],0],
+["Nguồn sử liệu nào là những di tích, đồ vật còn được lưu lại?",["Sử liệu truyền miệng","Sử liệu chữ viết","Sử liệu hiện vật","Sử liệu điện tử"],2],
 
-["Người tối cổ xuất hiện cách ngày nay khoảng bao lâu?",["4 triệu năm","4 nghìn năm","400 năm","40 triệu năm"],0],
+["Người tối cổ xuất hiện cách ngày nay khoảng bao lâu?",["4 nghìn năm","400 năm","40 triệu năm","4 triệu năm"],3],
 
 ["Công cụ lao động chủ yếu của Người tối cổ được làm bằng gì?",["Đá","Sắt","Đồng","Nhựa"],0],
 
-["Người tinh khôn xuất hiện khoảng bao nhiêu năm trước?",["4 vạn năm","400 năm","4 nghìn năm","40 triệu năm"],0],
+["Người tinh khôn xuất hiện khoảng bao nhiêu năm trước?",["400 năm","4 vạn năm","4 nghìn năm","40 triệu năm"],1],
 
-["Xã hội nguyên thủy trải qua những giai đoạn chính nào?",["Bầy người nguyên thủy và công xã thị tộc","Phong kiến và tư bản","Nô lệ và phong kiến","Tư bản và xã hội chủ nghĩa"],0],
+["Xã hội nguyên thủy trải qua những giai đoạn chính nào?",["Phong kiến và tư bản","Nô lệ và phong kiến","Bầy người nguyên thủy và công xã thị tộc","Tư bản và xã hội chủ nghĩa"],2],
 
-["Ai Cập cổ đại hình thành bên lưu vực con sông nào?",["Sông Nile","Sông Hằng","Sông Hoàng Hà","Sông Amazon"],0],
+["Ai Cập cổ đại hình thành bên lưu vực con sông nào?",["Sông Hằng","Sông Hoàng Hà","Sông Amazon","Sông Nile"],3],
 
 ["Lưỡng Hà cổ đại nằm giữa hai con sông nào?",["Tigris và Euphrates","Nile và Hằng","Hoàng Hà và Trường Giang","Amazon và Nile"],0],
 
-["Kim tự tháp là công trình nổi tiếng của nền văn minh nào?",["Ai Cập","Hy Lạp","La Mã","Ấn Độ"],0],
+["Kim tự tháp là công trình nổi tiếng của nền văn minh nào?",["Hy Lạp","Ai Cập","La Mã","Ấn Độ"],1],
 
-["Vạn Lý Trường Thành thuộc quốc gia nào?",["Trung Quốc","Ai Cập","Ấn Độ","Hy Lạp"],0],
+["Vạn Lý Trường Thành thuộc quốc gia nào?",["Ai Cập","Ấn Độ","Trung Quốc","Hy Lạp"],2],
 
-["Đấu trường Colosseum là công trình nổi tiếng của nền văn minh nào?",["La Mã","Ai Cập","Trung Quốc","Ấn Độ"],0],
+["Đấu trường Colosseum là công trình nổi tiếng của nền văn minh nào?",["Ai Cập","Trung Quốc","Ấn Độ","La Mã"],3],
 
 ["Chữ viết của người Ai Cập cổ đại được gọi là gì?",["Chữ tượng hình","Chữ La-tinh","Chữ Hán","Chữ Phạn"],0],
 
-["Vị trí địa lí có ý nghĩa gì đối với một quốc gia?",["Ảnh hưởng đến điều kiện tự nhiên và phát triển kinh tế","Không có ý nghĩa","Chỉ ảnh hưởng đến dân số","Chỉ ảnh hưởng đến thời tiết"],0],
+["Vị trí địa lí có ý nghĩa gì đối với một quốc gia?",["Không có ý nghĩa","Ảnh hưởng đến điều kiện tự nhiên và phát triển kinh tế","Chỉ ảnh hưởng đến dân số","Chỉ ảnh hưởng đến thời tiết"],1],
 
-["Trái Đất có dạng gần giống hình gì?",["Hình cầu","Hình vuông","Hình tam giác","Hình trụ"],0],
+["Trái Đất có dạng gần giống hình gì?",["Hình vuông","Hình tam giác","Hình cầu","Hình trụ"],2],
 
-["Trái Đất tự quay quanh trục theo hướng nào?",["Từ Tây sang Đông","Từ Đông sang Tây","Từ Bắc xuống Nam","Từ Nam lên Bắc"],0],
+["Trái Đất tự quay quanh trục theo hướng nào?",["Từ Đông sang Tây","Từ Bắc xuống Nam","Từ Nam lên Bắc","Từ Tây sang Đông"],3],
 
 ["Trái Đất quay một vòng quanh Mặt Trời mất khoảng bao lâu?",["365 ngày 6 giờ","24 giờ","30 ngày","12 giờ"],0],
 
-["Kinh tuyến gốc có số độ là bao nhiêu?",["0°","90°","180°","360°"],0],
+["Kinh tuyến gốc có số độ là bao nhiêu?",["90°","0°","180°","360°"],1],
 
-["Xích đạo có số độ vĩ là bao nhiêu?",["0°","90°","180°","45°"],0],
+["Xích đạo có số độ vĩ là bao nhiêu?",["90°","180°","0°","45°"],2],
 
-["Bản đồ là gì?",["Hình vẽ thu nhỏ một phần hoặc toàn bộ bề mặt Trái Đất","Một bức tranh","Một bảng số liệu","Một loại biểu đồ"],0],
+["Bản đồ là gì?",["Một bức tranh","Một bảng số liệu","Một loại biểu đồ","Hình vẽ thu nhỏ một phần hoặc toàn bộ bề mặt Trái Đất"],3],
 
 ["Địa hình núi thường có đặc điểm gì?",["Độ cao lớn và địa hình dốc","Hoàn toàn bằng phẳng","Thấp hơn biển","Không có độ dốc"],0],
 
-["Đồng bằng thường có đặc điểm gì?",["Tương đối bằng phẳng và thấp","Rất cao và dốc","Luôn có tuyết","Luôn là sa mạc"],0],
+["Đồng bằng thường có đặc điểm gì?",["Rất cao và dốc","Tương đối bằng phẳng và thấp","Luôn có tuyết","Luôn là sa mạc"],1],
 
-["Sa mạc là nơi có đặc điểm khí hậu như thế nào?",["Khô hạn, lượng mưa rất ít","Mưa nhiều quanh năm","Lạnh và ẩm quanh năm","Luôn có băng tuyết"],0],
+["Sa mạc là nơi có đặc điểm khí hậu như thế nào?",["Mưa nhiều quanh năm","Lạnh và ẩm quanh năm","Khô hạn, lượng mưa rất ít","Luôn có băng tuyết"],2],
 
-["Sông là gì?",["Dòng nước chảy thường xuyên trên bề mặt lục địa","Một vùng núi","Một vùng biển","Một loại đất"],0],
+["Sông là gì?",["Một vùng núi","Một vùng biển","Một loại đất","Dòng nước chảy thường xuyên trên bề mặt lục địa"],3],
 
 ["Hồ là gì?",["Khoảng nước đọng tương đối rộng trên đất liền","Dòng nước chảy ra biển","Một loại núi","Một loại khí"],0],
 
-["Khí hậu là gì?",["Sự lặp đi lặp lại của thời tiết trong thời gian dài","Thời tiết trong một giờ","Một trận mưa","Một cơn gió"],0],
+["Khí hậu là gì?",["Thời tiết trong một giờ","Sự lặp đi lặp lại của thời tiết trong thời gian dài","Một trận mưa","Một cơn gió"],1],
 
-["Thời tiết là trạng thái của khí quyển tại đâu?",["Một địa phương trong một thời điểm hoặc khoảng thời gian ngắn","Toàn bộ Trái Đất trong hàng nghìn năm","Chỉ trên biển","Chỉ ở vùng núi"],0],
+["Thời tiết là trạng thái của khí quyển tại đâu?",["Toàn bộ Trái Đất trong hàng nghìn năm","Chỉ trên biển","Một địa phương trong một thời điểm hoặc khoảng thời gian ngắn","Chỉ ở vùng núi"],2],
 
-["Khí hậu nhiệt đới thường có đặc điểm gì?",["Nhiệt độ cao","Luôn có băng tuyết","Nhiệt độ rất thấp","Không có mưa"],0],
+["Khí hậu nhiệt đới thường có đặc điểm gì?",["Luôn có băng tuyết","Nhiệt độ rất thấp","Không có mưa","Nhiệt độ cao"],3],
 
 ["Rừng nhiệt đới thường có đặc điểm gì?",["Nóng ẩm và sinh vật phong phú","Khô lạnh","Không có cây","Luôn có tuyết"],0],
 
-["Dân cư là gì?",["Tập hợp những người sinh sống trên một lãnh thổ","Các loài động vật","Các loại cây","Các dòng sông"],0],
+["Dân cư là gì?",["Các loài động vật","Tập hợp những người sinh sống trên một lãnh thổ","Các loại cây","Các dòng sông"],1],
 
-["Mật độ dân số được tính bằng gì?",["Số dân trên một đơn vị diện tích","Diện tích chia cho số núi","Số sông trên diện tích","Số cây trên diện tích"],0],
+["Mật độ dân số được tính bằng gì?",["Diện tích chia cho số núi","Số sông trên diện tích","Số dân trên một đơn vị diện tích","Số cây trên diện tích"],2],
 
-["Châu lục nào có diện tích lớn nhất thế giới?",["Châu Á","Châu Âu","Châu Phi","Châu Đại Dương"],0],
+["Châu lục nào có diện tích lớn nhất thế giới?",["Châu Âu","Châu Phi","Châu Đại Dương","Châu Á"],3],
 
 ["Châu Phi nổi tiếng với kiểu môi trường nào?",["Hoang mạc và xa van","Băng tuyết quanh năm","Rừng lá kim בלבד","Đồng bằng băng"],0],
 
-["Đỉnh núi cao nhất thế giới là gì?",["Everest","Phú Sĩ","An-pơ","Phan-xi-păng"],0],
+["Đỉnh núi cao nhất thế giới là gì?",["Phú Sĩ","Everest","An-pơ","Phan-xi-păng"],1],
 
-["Sông dài nhất Việt Nam chảy hoàn toàn trong lãnh thổ Việt Nam là sông nào?",["Sông Đồng Nai","Sông Hồng","Sông Mã","Sông Cả"],0],
+["Sông dài nhất Việt Nam chảy hoàn toàn trong lãnh thổ Việt Nam là sông nào?",["Sông Hồng","Sông Mã","Sông Đồng Nai","Sông Cả"],2],
 
-["Biển Đông nằm ở phía nào của Việt Nam?",["Phía Đông","Phía Tây","Phía Bắc","Phía Nam"],0],
+["Biển Đông nằm ở phía nào của Việt Nam?",["Phía Tây","Phía Bắc","Phía Nam","Phía Đông"],3],
 
 ["Việt Nam nằm ở khu vực nào của châu Á?",["Đông Nam Á","Đông Á","Nam Á","Tây Á"],0],
 
-["Hoàng Hà và Trường Giang là hai con sông lớn của quốc gia nào?",["Trung Quốc","Ấn Độ","Ai Cập","Hy Lạp"],0],
+["Hoàng Hà và Trường Giang là hai con sông lớn của quốc gia nào?",["Ấn Độ","Trung Quốc","Ai Cập","Hy Lạp"],1],
 
-["Ấn Độ cổ đại hình thành chủ yếu ở lưu vực sông nào?",["Sông Ấn và sông Hằng","Sông Nile","Sông Hồng","Sông Amazon"],0],
+["Ấn Độ cổ đại hình thành chủ yếu ở lưu vực sông nào?",["Sông Nile","Sông Hồng","Sông Ấn và sông Hằng","Sông Amazon"],2],
 
-["Hy Lạp cổ đại phát triển mạnh ở khu vực nào?",["Ven Địa Trung Hải","Bắc Âu","Nam Mỹ","Đông Á"],0],
+["Hy Lạp cổ đại phát triển mạnh ở khu vực nào?",["Bắc Âu","Nam Mỹ","Đông Á","Ven Địa Trung Hải"],3],
 
 ["Người Việt cổ đã sử dụng công cụ bằng kim loại nào?",["Đồng và sắt","Nhựa","Nhôm hiện đại","Thép không gỉ"],0],
 
-["Nhà nước đầu tiên trong lịch sử Việt Nam là gì?",["Văn Lang","Âu Lạc","Đại Việt","Đại Cồ Việt"],0],
+["Nhà nước đầu tiên trong lịch sử Việt Nam là gì?",["Âu Lạc","Văn Lang","Đại Việt","Đại Cồ Việt"],1],
 
-["Người đứng đầu nhà nước Văn Lang là ai?",["Các vua Hùng","An Dương Vương","Lý Công Uẩn","Trần Hưng Đạo"],0],
+["Người đứng đầu nhà nước Văn Lang là ai?",["An Dương Vương","Lý Công Uẩn","Các vua Hùng","Trần Hưng Đạo"],2],
 
-["An Dương Vương lập nước nào?",["Âu Lạc","Văn Lang","Đại Việt","Chăm-pa"],0],
+["An Dương Vương lập nước nào?",["Văn Lang","Đại Việt","Chăm-pa","Âu Lạc"],3],
 
 ["Công trình phòng thủ nổi tiếng của Âu Lạc là gì?",["Thành Cổ Loa","Vạn Lý Trường Thành","Kim tự tháp","Colosseum"],0],
 
-["Đồng bằng sông Hồng được bồi đắp chủ yếu bởi hệ thống sông nào?",["Sông Hồng và sông Thái Bình","Sông Nile","Sông Amazon","Sông Hằng"],0],
+["Đồng bằng sông Hồng được bồi đắp chủ yếu bởi hệ thống sông nào?",["Sông Nile","Sông Hồng và sông Thái Bình","Sông Amazon","Sông Hằng"],1],
 
-["Tài nguyên thiên nhiên là gì?",["Những thành phần tự nhiên có ích cho con người","Chỉ các công trình xây dựng","Chỉ các thành phố","Các loại phương tiện giao thông"],0],
+["Tài nguyên thiên nhiên là gì?",["Chỉ các công trình xây dựng","Chỉ các thành phố","Những thành phần tự nhiên có ích cho con người","Các loại phương tiện giao thông"],2],
 
-["Khoáng sản là gì?",["Khoáng vật và đá có ích được con người khai thác","Động vật hoang dã","Cây trồng","Nước mưa"],0],
+["Khoáng sản là gì?",["Động vật hoang dã","Cây trồng","Nước mưa","Khoáng vật và đá có ích được con người khai thác"],3],
 
 ["Dầu mỏ thuộc nhóm tài nguyên nào?",["Năng lượng","Đất","Sinh vật","Nước"],0],
 
-["Rừng có vai trò nào sau đây?",["Điều hòa khí hậu và bảo vệ đất","Làm tăng xói mòn","Làm mất đa dạng sinh học","Làm giảm oxygen"],0],
+["Rừng có vai trò nào sau đây?",["Làm tăng xói mòn","Điều hòa khí hậu và bảo vệ đất","Làm mất đa dạng sinh học","Làm giảm oxygen"],1],
 
-["Con người cần làm gì để bảo vệ tài nguyên thiên nhiên?",["Khai thác hợp lí và tiết kiệm","Khai thác càng nhiều càng tốt","Phá rừng","Xả rác xuống sông"],0]
+["Con người cần làm gì để bảo vệ tài nguyên thiên nhiên?",["Khai thác càng nhiều càng tốt","Phá rừng","Khai thác hợp lí và tiết kiệm","Xả rác xuống sông"],2]
 
 ];
+
+
 
 let gameQuestions=[];
 let currentQuestion=0;

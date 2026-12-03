@@ -701,156 +701,158 @@ Hãy bắt đầu chuyến phiêu lưu khám phá Khoa học tự nhiên!
 
 <script>
 
+
 const questionBank=[
 
 ["Khoa học tự nhiên nghiên cứu về điều gì?",
-["Thế giới tự nhiên","Lịch sử","Văn học","Nghệ thuật"],0],
+["Lịch sử","Thế giới tự nhiên","Văn học","Nghệ thuật"],1],
 
 ["Đơn vị đo độ dài trong hệ SI là gì?",
-["Mét","Kilôgam","Giây","Lít"],0],
+["Kilôgam","Giây","Mét","Lít"],2],
 
 ["Dụng cụ dùng để đo chiều dài là gì?",
-["Thước","Cân","Nhiệt kế","Đồng hồ"],0],
+["Cân","Nhiệt kế","Đồng hồ","Thước"],3],
 
 ["Đơn vị đo khối lượng trong hệ SI là gì?",
 ["Kilôgam","Mét","Giây","Độ C"],0],
 
 ["Dụng cụ dùng để đo khối lượng là gì?",
-["Cân","Thước","Nhiệt kế","Kính lúp"],0],
+["Thước","Cân","Nhiệt kế","Kính lúp"],1],
 
 ["Dụng cụ dùng để đo nhiệt độ là gì?",
-["Nhiệt kế","Cân","Thước","Kính hiển vi"],0],
+["Cân","Thước","Nhiệt kế","Kính hiển vi"],2],
 
 ["Nhiệt độ nước đá đang tan ở điều kiện thường khoảng bao nhiêu?",
-["0°C","10°C","50°C","100°C"],0],
+["10°C","50°C","100°C","0°C"],3],
 
 ["Nước sôi ở nhiệt độ khoảng bao nhiêu ở điều kiện thường?",
 ["100°C","50°C","0°C","20°C"],0],
 
 ["Kính lúp dùng để làm gì?",
-["Quan sát vật nhỏ","Đo nhiệt độ","Đo khối lượng","Đo thời gian"],0],
+["Đo nhiệt độ","Quan sát vật nhỏ","Đo khối lượng","Đo thời gian"],1],
 
 ["Kính hiển vi dùng để làm gì?",
-["Quan sát các vật rất nhỏ","Đo chiều dài","Đo khối lượng","Đo nhiệt độ"],0],
+["Đo chiều dài","Đo khối lượng","Quan sát các vật rất nhỏ","Đo nhiệt độ"],2],
 
 ["Tế bào là gì?",
-["Đơn vị cấu tạo cơ bản của cơ thể sống","Một loại mô","Một cơ quan","Một loại thức ăn"],0],
+["Một loại mô","Một cơ quan","Một loại thức ăn","Đơn vị cấu tạo cơ bản của cơ thể sống"],3],
 
 ["Thành phần nào có ở tế bào thực vật mà tế bào động vật không có?",
 ["Thành tế bào và lục lạp","Nhân tế bào","Màng tế bào","Tế bào chất"],0],
 
 ["Bộ phận điều khiển hoạt động của tế bào là gì?",
-["Nhân tế bào","Màng tế bào","Không bào","Thành tế bào"],0],
+["Màng tế bào","Nhân tế bào","Không bào","Thành tế bào"],1],
 
 ["Quang hợp là quá trình gì?",
-["Cây xanh sử dụng ánh sáng để tạo chất hữu cơ","Động vật hô hấp","Nước bay hơi","Đất bị xói mòn"],0],
+["Động vật hô hấp","Nước bay hơi","Cây xanh sử dụng ánh sáng để tạo chất hữu cơ","Đất bị xói mòn"],2],
 
 ["Cây xanh quang hợp chủ yếu nhờ chất nào?",
-["Diệp lục","Protein","Tinh bột","Nước muối"],0],
+["Protein","Tinh bột","Nước muối","Diệp lục"],3],
 
 ["Hô hấp tế bào giúp sinh vật làm gì?",
 ["Giải phóng năng lượng","Tạo ánh sáng","Tạo đất","Tạo nước biển"],0],
 
 ["Sinh vật nào sau đây là động vật?",
-["Con mèo","Cây lúa","Cây cam","Nấm"],0],
+["Cây lúa","Con mèo","Cây cam","Nấm"],1],
 
 ["Sinh vật nào sau đây là thực vật?",
-["Cây đậu","Con cá","Con chim","Con mèo"],0],
+["Con cá","Con chim","Cây đậu","Con mèo"],2],
 
 ["Nấm có phải là thực vật không?",
-["Không","Có","Luôn luôn là động vật","Chỉ là vi khuẩn"],0],
+["Có","Luôn luôn là động vật","Chỉ là vi khuẩn","Không"],3],
 
 ["Vi khuẩn thường có kích thước như thế nào?",
 ["Rất nhỏ","Rất lớn","Bằng con người","Bằng cây cổ thụ"],0],
 
 ["Vật chất tồn tại chủ yếu ở những thể nào?",
-["Rắn, lỏng, khí","Chỉ thể rắn","Chỉ thể lỏng","Chỉ thể khí"],0],
+["Chỉ thể rắn","Rắn, lỏng, khí","Chỉ thể lỏng","Chỉ thể khí"],1],
 
 ["Nước ở thể rắn là gì?",
-["Nước đá","Hơi nước","Nước lỏng","Mây"],0],
+["Hơi nước","Nước lỏng","Nước đá","Mây"],2],
 
 ["Hơi nước thuộc thể nào?",
-["Thể khí","Thể rắn","Thể lỏng","Thể plasma"],0],
+["Thể rắn","Thể lỏng","Thể plasma","Thể khí"],3],
 
 ["Sự chuyển từ thể rắn sang thể lỏng gọi là gì?",
 ["Sự nóng chảy","Sự đông đặc","Sự bay hơi","Sự ngưng tụ"],0],
 
 ["Sự chuyển từ thể lỏng sang thể khí gọi là gì?",
-["Sự bay hơi","Sự đông đặc","Sự nóng chảy","Sự ngưng tụ"],0],
+["Sự đông đặc","Sự bay hơi","Sự nóng chảy","Sự ngưng tụ"],1],
 
 ["Sự chuyển từ thể khí sang thể lỏng gọi là gì?",
-["Sự ngưng tụ","Sự bay hơi","Sự nóng chảy","Sự đông đặc"],0],
+["Sự bay hơi","Sự nóng chảy","Sự ngưng tụ","Sự đông đặc"],2],
 
 ["Không khí gồm chủ yếu những khí nào?",
-["Nitrogen và oxygen","Hydrogen và helium","Carbon dioxide và hydrogen","Oxygen và helium"],0],
+["Hydrogen và helium","Carbon dioxide và hydrogen","Oxygen và helium","Nitrogen và oxygen"],3],
 
 ["Khí oxygen cần thiết cho quá trình nào?",
 ["Hô hấp và sự cháy","Quang hợp duy nhất","Đông đặc","Nóng chảy"],0],
 
 ["Khí carbon dioxide được cây xanh sử dụng trong quá trình nào?",
-["Quang hợp","Hô hấp của động vật","Đông đặc","Bay hơi"],0],
+["Hô hấp của động vật","Quang hợp","Đông đặc","Bay hơi"],1],
 
 ["Lực là gì?",
-["Tác dụng đẩy hoặc kéo của vật này lên vật khác","Một dạng năng lượng ánh sáng","Một loại vật chất","Một loại nhiệt"],0],
+["Một dạng năng lượng ánh sáng","Một loại vật chất","Tác dụng đẩy hoặc kéo của vật này lên vật khác","Một loại nhiệt"],2],
 
 ["Đơn vị của lực là gì?",
-["Newton","Mét","Kilôgam","Giây"],0],
+["Mét","Kilôgam","Giây","Newton"],3],
 
 ["Lực hấp dẫn của Trái Đất tác dụng lên vật gọi là gì?",
 ["Trọng lực","Lực ma sát","Lực đàn hồi","Lực đẩy"],0],
 
 ["Lực ma sát xuất hiện khi nào?",
-["Khi các bề mặt tiếp xúc và có xu hướng trượt lên nhau","Khi vật phát sáng","Khi vật bay","Khi có nhiệt độ cao"],0],
+["Khi vật phát sáng","Khi các bề mặt tiếp xúc và có xu hướng trượt lên nhau","Khi vật bay","Khi có nhiệt độ cao"],1],
 
 ["Âm thanh được tạo ra do đâu?",
-["Vật dao động","Vật đứng yên","Ánh sáng","Nhiệt độ"],0],
+["Vật đứng yên","Ánh sáng","Vật dao động","Nhiệt độ"],2],
 
 ["Âm thanh truyền được trong môi trường nào?",
-["Rắn, lỏng và khí","Chỉ chân không","Chỉ chất rắn","Chỉ chất khí"],0],
+["Chỉ chân không","Chỉ chất rắn","Chỉ chất khí","Rắn, lỏng và khí"],3],
 
 ["Ánh sáng truyền theo đường nào trong môi trường trong suốt đồng tính?",
 ["Đường thẳng","Đường cong","Đường tròn","Đường gấp khúc"],0],
 
 ["Nguồn sáng là gì?",
-["Vật tự phát ra ánh sáng","Vật chỉ phản xạ ánh sáng","Vật không nhìn thấy","Vật không có nhiệt"],0],
+["Vật chỉ phản xạ ánh sáng","Vật tự phát ra ánh sáng","Vật không nhìn thấy","Vật không có nhiệt"],1],
 
 ["Mặt Trời là gì?",
-["Một ngôi sao","Một hành tinh","Một vệ tinh","Một thiên thạch"],0],
+["Một hành tinh","Một vệ tinh","Một ngôi sao","Một thiên thạch"],2],
 
 ["Trái Đất là gì?",
-["Một hành tinh","Một ngôi sao","Một vệ tinh tự nhiên","Một thiên hà"],0],
+["Một ngôi sao","Một vệ tinh tự nhiên","Một thiên hà","Một hành tinh"],3],
 
 ["Mặt Trăng là gì?",
 ["Vệ tinh tự nhiên của Trái Đất","Một ngôi sao","Một hành tinh độc lập","Một thiên hà"],0],
 
 ["Hệ Mặt Trời gồm Mặt Trời và bao nhiêu hành tinh?",
-["8","7","9","10"],0],
+["7","8","9","10"],1],
 
 ["Hành tinh nào gần Mặt Trời nhất?",
-["Sao Thủy","Trái Đất","Sao Hỏa","Sao Mộc"],0],
+["Trái Đất","Sao Hỏa","Sao Thủy","Sao Mộc"],2],
 
 ["Hành tinh nào được gọi là hành tinh đỏ?",
-["Sao Hỏa","Sao Kim","Sao Thủy","Sao Hải Vương"],0],
+["Sao Kim","Sao Thủy","Sao Hải Vương","Sao Hỏa"],3],
 
 ["Nước có vai trò gì đối với sự sống?",
 ["Rất cần thiết cho sự sống","Không cần thiết","Chỉ dùng để uống","Chỉ có ở biển"],0],
 
 ["Đất cung cấp gì cho cây?",
-["Nước và chất dinh dưỡng","Ánh sáng","Âm thanh","Không khí duy nhất"],0],
+["Ánh sáng","Nước và chất dinh dưỡng","Âm thanh","Không khí duy nhất"],1],
 
 ["Hệ sinh thái gồm những thành phần nào?",
-["Sinh vật và môi trường sống của chúng","Chỉ động vật","Chỉ thực vật","Chỉ đất"],0],
+["Chỉ động vật","Chỉ thực vật","Sinh vật và môi trường sống của chúng","Chỉ đất"],2],
 
 ["Chuỗi thức ăn bắt đầu thường từ sinh vật nào?",
-["Sinh vật sản xuất","Động vật ăn thịt","Con người","Vi khuẩn"],0],
+["Động vật ăn thịt","Con người","Vi khuẩn","Sinh vật sản xuất"],3],
 
 ["Sinh vật sản xuất chủ yếu là gì?",
 ["Thực vật xanh","Động vật","Nấm","Con người"],0],
 
 ["Bảo vệ môi trường cần làm gì?",
-["Sử dụng tài nguyên hợp lí và giảm ô nhiễm","Xả rác bừa bãi","Phá rừng","Lãng phí nước"],0]
+["Xả rác bừa bãi","Sử dụng tài nguyên hợp lí và giảm ô nhiễm","Phá rừng","Lãng phí nước"],1]
 
 ];
+
 
 let gameQuestions=[];
 let currentQuestion=0;
